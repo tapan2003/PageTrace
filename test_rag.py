@@ -3,6 +3,7 @@ import pytest
 from assistant import ask
 from demo import manuals
 from models import Models
+from query import repair
 from retrieval import Index, page_preview, read_files, split_page
 
 
@@ -49,6 +50,38 @@ def test_multiple_questions(index):
     assert [a.source.file for a in answers] == ["Atlas.pdf", "Beacon.pdf"]
     for answer in answers:
         assert answer.text.lower() in answer.source.text.lower()
+
+
+@pytest.mark.parametrize("question", [
+    "When does Atlas run fullbackup",
+    "When does Atlas run full backup",
+    "When does Atals run full bakcup",
+    "whendoesatlasrunfullbackup",
+    "When does Atlas run fullbackupp",
+])
+def test_imperfect_questions(index, question):
+    answer, = ask(index, question)
+    assert answer.question == question
+    assert (answer.source.file, answer.source.page) == ("Atlas.pdf", 1)
+    assert "02:00 UTC" in answer.text
+
+
+def test_question_boundaries(index):
+    answers = ask(index, "When does Atlas run fullbackup?How long does Beacon retain request logs")
+    assert [a.source.file for a in answers] == ["Atlas.pdf", "Beacon.pdf"]
+    assert "30 days" in answers[1].text
+
+
+def test_short_query(index):
+    answer, = ask(index, "Atlas fullbackup")
+    assert "02:00 UTC" in answer.text
+    assert answer.source.file == "Atlas.pdf"
+
+
+def test_repair_preserves_identifiers_and_ambiguous_words():
+    vocabulary = {"full", "backup", "fullbackup", "run", "runs", "rune", "atlas"}
+    query = "fullbackup RAM v2.1 runa"
+    assert repair(query, vocabulary) == query
 
 
 def test_missing_evidence(index):

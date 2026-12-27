@@ -2,6 +2,7 @@
 from dataclasses import dataclass
 import re
 
+from query import repair
 from retrieval import Passage
 
 MIN_SCORE = 2.0
@@ -24,22 +25,28 @@ def normalized(text):
 
 
 def answer_one(index, question):
+    original = question
     searches = [question]
     hits = index.search(question)
     best, score = hits[0]
     if score < MIN_SCORE:
-        terms = re.findall(r"\b\w+\b", question.lower())
-        keywords = [word for word in terms if word in index.lexical.vocabulary_]
-        retry = " ".join(keywords)
-        if retry and retry != question.lower().rstrip("?"):
+        vocabulary = index.lexical.vocabulary_
+        retry = repair(question, vocabulary)
+        if retry != question:
+            question = retry
+        else:
+            terms = re.findall(r"\b\w+\b", question.lower())
+            retry = " ".join(word for word in terms if word in vocabulary)
+        if retry and retry != original.lower().rstrip("?"):
             searches.append(retry)
             more = index.search(retry, "hybrid")
             candidates = list(dict.fromkeys([p for p, _ in hits[:4]] + [p for p, _ in more[:4]]))
             scores = index.models.rank(question, [p.text for p in candidates])
             position = scores.argmax()
             best, score = candidates[position], float(scores[position])
-    if score < MIN_SCORE:
-        return Answer(question, MISSING, None, searches, score)
+    # A relevant sentence can be buried in an otherwise weak passage.
+    if score < 0:
+        return Answer(original, MISSING, None, searches, score)
 
     sentences = re.split(r"(?<=[.!?])\s+", best.text)
     # A section title can match the topic without supplying an answer.
@@ -47,17 +54,20 @@ def answer_one(index, question):
     scores = index.models.rank(question, sentences)
     evidence = sentences[scores.argmax()]
     if scores.max() < MIN_SENTENCE_SCORE:
-        return Answer(question, MISSING, None, searches, score)
+        return Answer(original, MISSING, None, searches, score)
+    # Short search phrases often lack enough context for a standalone answer.
+    if len(question.split()) <= 3:
+        return Answer(original, evidence, best, searches, score)
     text = index.models.generate(question, evidence)
     # Only accept a span from the strongest sentence, never a nearby distractor.
     span = re.escape(normalized(text))
     # A model can repeat a query term instead of answering it.
     repeated = normalized(text) in normalized(question)
     if text and not repeated and re.search(r"(?<!\w)" + span + r"(?!\w)", normalized(evidence)):
-        return Answer(question, text, best, searches, score, True)
-    return Answer(question, evidence, best, searches, score)
+        return Answer(original, text, best, searches, score, True)
+    return Answer(original, evidence, best, searches, score)
 
 
 def ask(index, question):
-    parts = [q.strip() for q in re.split(r"(?<=\?)\s+", question.strip()) if q.strip()]
-    return [answer_one(index, q) for q in parts]
+    parts = re.split(r"(?<=\?)(?!\?)|\n+", question.strip())
+    return [answer_one(index, q.strip()) for q in parts if q.strip().strip("?")]

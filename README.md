@@ -60,7 +60,8 @@ The Python benchmark downloads the documentation archive on first use. Check the
 ## Limitations
 
 - Scanned PDFs require OCR before indexing.
-- The app works best for short factual questions. For multiple questions, end each one with a question mark.
+- The app works best for short factual questions. A question mark is optional. Separate multiple questions with a question mark or a new line.
+- A weak search can trigger a retry for joined words and likely typos. Check **Search details** to see what the app searched for.
 - Answers that require combining details from several pages may be incomplete.
 
 ## Models
