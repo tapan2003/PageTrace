@@ -18,14 +18,14 @@
             ],
             [
               "howto-logging.pdf",
-              1
+              6
             ],
             [
               "howto-logging.pdf",
-              6
+              1
             ]
           ],
-          "ms": 10.53
+          "ms": 6.73
         },
         "dense": {
           "pages": [
@@ -42,14 +42,10 @@
               12
             ]
           ],
-          "ms": 14.36
+          "ms": 12.65
         },
         "hybrid": {
           "pages": [
-            [
-              "howto-logging.pdf",
-              1
-            ],
             [
               "howto-logging.pdf",
               7
@@ -57,27 +53,31 @@
             [
               "howto-logging.pdf",
               12
+            ],
+            [
+              "howto-logging.pdf",
+              1
             ]
           ],
-          "ms": 13.24
+          "ms": 10.96
         },
         "rerank": {
           "pages": [
             [
               "howto-logging.pdf",
-              9
-            ],
-            [
-              "howto-logging.pdf",
-              12
+              8
             ],
             [
               "howto-logging.pdf",
               6
+            ],
+            [
+              "howto-logging.pdf",
+              12
             ]
           ],
-          "ms": 434.7,
-          "score": 2.6
+          "ms": 196.99,
+          "score": 2.87
         }
       }
     ]
@@ -108,7 +108,7 @@
               3
             ]
           ],
-          "ms": 6.9
+          "ms": 5.62
         },
         "dense": {
           "pages": [
@@ -125,7 +125,7 @@
               4
             ]
           ],
-          "ms": 17.44
+          "ms": 14.51
         },
         "hybrid": {
           "pages": [
@@ -142,7 +142,7 @@
               8
             ]
           ],
-          "ms": 17.03
+          "ms": 13.46
         },
         "rerank": {
           "pages": [
@@ -156,11 +156,11 @@
             ],
             [
               "howto-logging.pdf",
-              8
+              3
             ]
           ],
-          "ms": 566.6,
-          "score": -0.41
+          "ms": 329.45,
+          "score": 0.19
         }
       }
     ]
@@ -188,10 +188,10 @@
             ],
             [
               "howto-logging.pdf",
-              5
+              4
             ]
           ],
-          "ms": 7.2
+          "ms": 7.75
         },
         "dense": {
           "pages": [
@@ -208,7 +208,7 @@
               12
             ]
           ],
-          "ms": 18.42
+          "ms": 21.08
         },
         "hybrid": {
           "pages": [
@@ -225,7 +225,7 @@
               6
             ]
           ],
-          "ms": 16.44
+          "ms": 19.76
         },
         "rerank": {
           "pages": [
@@ -242,8 +242,8 @@
               6
             ]
           ],
-          "ms": 567.62,
-          "score": 1.81
+          "ms": 535.43,
+          "score": 1.89
         }
       }
     ]
@@ -274,7 +274,7 @@
               13
             ]
           ],
-          "ms": 7.24
+          "ms": 6.52
         },
         "dense": {
           "pages": [
@@ -284,14 +284,14 @@
             ],
             [
               "howto-logging.pdf",
-              8
+              2
             ],
             [
               "howto-logging.pdf",
-              7
+              8
             ]
           ],
-          "ms": 16.76
+          "ms": 16.36
         },
         "hybrid": {
           "pages": [
@@ -308,7 +308,7 @@
               7
             ]
           ],
-          "ms": 16.78
+          "ms": 17.18
         },
         "rerank": {
           "pages": [
@@ -325,8 +325,8 @@
               13
             ]
           ],
-          "ms": 372.13,
-          "score": 4.93
+          "ms": 251.1,
+          "score": 4.73
         }
       }
     ]
@@ -353,11 +353,11 @@
               1
             ],
             [
-              "tutorial.pdf",
-              45
+              "howto-sorting.pdf",
+              7
             ]
           ],
-          "ms": 6.07
+          "ms": 6.47
         },
         "dense": {
           "pages": [
@@ -370,11 +370,11 @@
               3
             ],
             [
-              "tutorial.pdf",
-              129
+              "howto-sorting.pdf",
+              2
             ]
           ],
-          "ms": 15.46
+          "ms": 13.19
         },
         "hybrid": {
           "pages": [
@@ -391,7 +391,7 @@
               1
             ]
           ],
-          "ms": 14.97
+          "ms": 13.67
         },
         "rerank": {
           "pages": [
@@ -404,12 +404,12 @@
               3
             ],
             [
-              "tutorial.pdf",
-              45
+              "howto-sorting.pdf",
+              2
             ]
           ],
-          "ms": 579.4,
-          "score": 3.69
+          "ms": 352.79,
+          "score": 3.97
         }
       }
     ]
@@ -440,7 +440,7 @@
               4
             ]
           ],
-          "ms": 7.67
+          "ms": 8.69
         },
         "dense": {
           "pages": [
@@ -457,42 +457,42 @@
               4
             ]
           ],
-          "ms": 17.12
+          "ms": 17.31
         },
         "hybrid": {
           "pages": [
-            [
-              "howto-sorting.pdf",
-              4
-            ],
             [
               "tutorial.pdf",
               39
             ],
             [
-              "howto-logging.pdf",
-              7
+              "howto-sorting.pdf",
+              4
+            ],
+            [
+              "howto-sorting.pdf",
+              2
             ]
           ],
-          "ms": 16.53
+          "ms": 13.23
         },
         "rerank": {
           "pages": [
+            [
+              "howto-sorting.pdf",
+              2
+            ],
             [
               "howto-sorting.pdf",
               1
             ],
             [
               "tutorial.pdf",
-              39
-            ],
-            [
-              "tutorial.pdf",
-              102
+              48
             ]
           ],
-          "ms": 642.25,
-          "score": -0.94
+          "ms": 369.64,
+          "score": -1.1
         }
       }
     ]
@@ -523,7 +523,7 @@
               4
             ]
           ],
-          "ms": 8.19
+          "ms": 5.56
         },
         "dense": {
           "pages": [
@@ -537,16 +537,16 @@
             ],
             [
               "howto-sorting.pdf",
-              4
+              5
             ]
           ],
-          "ms": 18.21
+          "ms": 13.02
         },
         "hybrid": {
           "pages": [
             [
               "howto-sorting.pdf",
-              2
+              3
             ],
             [
               "howto-sorting.pdf",
@@ -557,25 +557,25 @@
               44
             ]
           ],
-          "ms": 17.74
+          "ms": 13.09
         },
         "rerank": {
           "pages": [
             [
               "howto-sorting.pdf",
-              4
+              3
             ],
             [
               "howto-sorting.pdf",
-              3
+              4
             ],
             [
               "tutorial.pdf",
               44
             ]
           ],
-          "ms": 624.72,
-          "score": -2.55
+          "ms": 269.93,
+          "score": -1.72
         }
       }
     ]
@@ -606,7 +606,7 @@
               4
             ]
           ],
-          "ms": 6.94
+          "ms": 5.14
         },
         "dense": {
           "pages": [
@@ -615,50 +615,50 @@
               2
             ],
             [
-              "tutorial.pdf",
-              129
-            ],
-            [
               "howto-sorting.pdf",
               3
+            ],
+            [
+              "tutorial.pdf",
+              129
             ]
           ],
-          "ms": 16.26
+          "ms": 12.22
         },
         "hybrid": {
           "pages": [
             [
-              "tutorial.pdf",
-              129
-            ],
-            [
               "howto-sorting.pdf",
               2
+            ],
+            [
+              "tutorial.pdf",
+              129
             ],
             [
               "howto-sorting.pdf",
               5
             ]
           ],
-          "ms": 16.17
+          "ms": 11.38
         },
         "rerank": {
           "pages": [
             [
-              "tutorial.pdf",
-              129
-            ],
-            [
               "howto-sorting.pdf",
               2
+            ],
+            [
+              "tutorial.pdf",
+              129
             ],
             [
               "howto-sorting.pdf",
               5
             ]
           ],
-          "ms": 567.68,
-          "score": 3.17
+          "ms": 262.88,
+          "score": 3.74
         }
       }
     ]
@@ -689,13 +689,13 @@
               6
             ]
           ],
-          "ms": 7.17
+          "ms": 5.29
         },
         "dense": {
           "pages": [
             [
               "howto-argparse.pdf",
-              6
+              5
             ],
             [
               "howto-argparse.pdf",
@@ -703,16 +703,16 @@
             ],
             [
               "howto-argparse.pdf",
-              5
+              6
             ]
           ],
-          "ms": 17.44
+          "ms": 12.04
         },
         "hybrid": {
           "pages": [
             [
               "howto-argparse.pdf",
-              6
+              1
             ],
             [
               "howto-argparse.pdf",
@@ -720,10 +720,10 @@
             ],
             [
               "howto-argparse.pdf",
-              1
+              6
             ]
           ],
-          "ms": 16.42
+          "ms": 12.79
         },
         "rerank": {
           "pages": [
@@ -737,11 +737,11 @@
             ],
             [
               "howto-argparse.pdf",
-              1
+              9
             ]
           ],
-          "ms": 555.79,
-          "score": 3.16
+          "ms": 266.33,
+          "score": 3.02
         }
       }
     ]
@@ -772,24 +772,24 @@
               7
             ]
           ],
-          "ms": 8.08
+          "ms": 6.59
         },
         "dense": {
           "pages": [
-            [
-              "howto-argparse.pdf",
-              6
-            ],
             [
               "howto-argparse.pdf",
               4
             ],
             [
               "howto-argparse.pdf",
-              12
+              6
+            ],
+            [
+              "howto-argparse.pdf",
+              5
             ]
           ],
-          "ms": 20.58
+          "ms": 11.76
         },
         "hybrid": {
           "pages": [
@@ -803,28 +803,28 @@
             ],
             [
               "howto-argparse.pdf",
-              9
+              6
             ]
           ],
-          "ms": 20.23
+          "ms": 11.73
         },
         "rerank": {
           "pages": [
-            [
-              "howto-argparse.pdf",
-              7
-            ],
             [
               "howto-argparse.pdf",
               5
             ],
             [
               "howto-argparse.pdf",
+              7
+            ],
+            [
+              "howto-argparse.pdf",
               9
             ]
           ],
-          "ms": 603.29,
-          "score": 3.72
+          "ms": 253.55,
+          "score": 4.35
         }
       }
     ]
@@ -855,7 +855,7 @@
               5
             ]
           ],
-          "ms": 6.22
+          "ms": 4.72
         },
         "dense": {
           "pages": [
@@ -865,14 +865,14 @@
             ],
             [
               "howto-argparse.pdf",
-              14
+              1
             ],
             [
               "howto-argparse.pdf",
-              1
+              10
             ]
           ],
-          "ms": 15.61
+          "ms": 10.1
         },
         "hybrid": {
           "pages": [
@@ -889,7 +889,7 @@
               3
             ]
           ],
-          "ms": 16.21
+          "ms": 10.69
         },
         "rerank": {
           "pages": [
@@ -903,11 +903,11 @@
             ],
             [
               "howto-argparse.pdf",
-              14
+              5
             ]
           ],
-          "ms": 559.95,
-          "score": 6.52
+          "ms": 279.43,
+          "score": 6.47
         }
       }
     ]
@@ -938,7 +938,7 @@
               125
             ]
           ],
-          "ms": 6.57
+          "ms": 9.63
         },
         "dense": {
           "pages": [
@@ -955,7 +955,7 @@
               25
             ]
           ],
-          "ms": 15.7
+          "ms": 19.36
         },
         "hybrid": {
           "pages": [
@@ -972,7 +972,7 @@
               18
             ]
           ],
-          "ms": 15.97
+          "ms": 20.09
         },
         "rerank": {
           "pages": [
@@ -989,8 +989,8 @@
               40
             ]
           ],
-          "ms": 415.66,
-          "score": -2.03
+          "ms": 225.47,
+          "score": -2.47
         }
       }
     ]
@@ -1021,7 +1021,7 @@
               19
             ]
           ],
-          "ms": 6.42
+          "ms": 6.14
         },
         "dense": {
           "pages": [
@@ -1038,7 +1038,7 @@
               19
             ]
           ],
-          "ms": 15.82
+          "ms": 11.74
         },
         "hybrid": {
           "pages": [
@@ -1055,7 +1055,7 @@
               19
             ]
           ],
-          "ms": 15.47
+          "ms": 11.96
         },
         "rerank": {
           "pages": [
@@ -1072,8 +1072,8 @@
               88
             ]
           ],
-          "ms": 610.02,
-          "score": 5.45
+          "ms": 298.91,
+          "score": 5.26
         }
       }
     ]
@@ -1100,11 +1100,11 @@
               130
             ],
             [
-              "howto-sorting.pdf",
-              5
+              "tutorial.pdf",
+              129
             ]
           ],
-          "ms": 8.08
+          "ms": 5.13
         },
         "dense": {
           "pages": [
@@ -1121,26 +1121,9 @@
               130
             ]
           ],
-          "ms": 20.29
+          "ms": 11.29
         },
         "hybrid": {
-          "pages": [
-            [
-              "tutorial.pdf",
-              45
-            ],
-            [
-              "tutorial.pdf",
-              130
-            ],
-            [
-              "howto-logging.pdf",
-              11
-            ]
-          ],
-          "ms": 19.26
-        },
-        "rerank": {
           "pages": [
             [
               "tutorial.pdf",
@@ -1155,8 +1138,25 @@
               44
             ]
           ],
-          "ms": 544.13,
-          "score": 9.54
+          "ms": 11.27
+        },
+        "rerank": {
+          "pages": [
+            [
+              "tutorial.pdf",
+              45
+            ],
+            [
+              "tutorial.pdf",
+              44
+            ],
+            [
+              "tutorial.pdf",
+              130
+            ]
+          ],
+          "ms": 247.7,
+          "score": 9.51
         }
       }
     ]
@@ -1187,7 +1187,7 @@
               3
             ]
           ],
-          "ms": 7.05
+          "ms": 5.44
         },
         "dense": {
           "pages": [
@@ -1204,7 +1204,7 @@
               108
             ]
           ],
-          "ms": 17.0
+          "ms": 9.95
         },
         "hybrid": {
           "pages": [
@@ -1221,7 +1221,7 @@
               106
             ]
           ],
-          "ms": 15.44
+          "ms": 10.52
         },
         "rerank": {
           "pages": [
@@ -1238,8 +1238,8 @@
               106
             ]
           ],
-          "ms": 586.15,
-          "score": 6.29
+          "ms": 242.12,
+          "score": 6.23
         }
       }
     ]

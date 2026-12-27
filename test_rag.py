@@ -1,4 +1,7 @@
+from io import BytesIO
+
 import pytest
+from reportlab.pdfgen.canvas import Canvas
 
 from assistant import ask
 from demo import manuals
@@ -106,3 +109,61 @@ def test_unsupported_generation(index, monkeypatch):
     answer, = ask(index, "How long does Atlas keep daily snapshots?")
     assert not answer.generated
     assert "14 days" in answer.text
+
+
+@pytest.fixture(scope="module")
+def report(index):
+    data = BytesIO()
+    pdf = Canvas(data)
+    pdf.drawString(40, 750, "Contents")
+    pdf.drawString(40, 730, "1 Section II Project expenses 2")
+    pdf.drawString(40, 710, "2 Section III Operations 3")
+    pdf.showPage()
+    for x, title, values in [(40, "Team", ["Design", "Testing", "Support"]),
+                             (190, "Cost ($)", ["125.50", "54.50", "20"]),
+                             (305, "Hours", ["10", "7", "3"])]:
+        pdf.drawString(x, 740, title)
+        for pos, value in enumerate(values):
+            pdf.drawString(x, 710 - pos * 20, value)
+    pdf.showPage()
+    pdf.drawString(40, 740, "Manager: Morgan")
+    pdf.drawString(40, 710, "The final delivery date is 30 September.")
+    pdf.save()
+    return Index({"project.pdf": data.getvalue()}, index.models)
+
+
+@pytest.mark.parametrize("question,expected", [
+    ("Total cost in section 2", "$200"),
+    ("How many hours in total?", "20 hours"),
+    ("Average cost", "$66.67"),
+    ("Which team spent the most?", "Design"),
+    ("What was the cost difference between Design and Testing?", "$71"),
+    ("How much did Testing spend?", "$54.5"),
+])
+def test_column_questions(report, question, expected):
+    answer, = ask(report, question)
+    assert expected in answer.text
+    assert answer.source.page == 2
+
+
+def test_missing_denominator(report):
+    answer, = ask(report, "What is the cost percentage?")
+    assert "maximum" in answer.text and "%" not in answer.text
+
+
+def test_field_and_paraphrase(report):
+    manager, date = ask(report, "Who is the manager in section 3 and when is the project due?")
+    assert manager.text == "Morgan"
+    assert "30 September" in date.text
+    assert manager.source.page == date.source.page == 3
+
+
+def test_unrelated_metric(report):
+    answer, = ask(report, "What was the total revenue in section 2?")
+    assert answer.source is None
+
+
+def test_two_sources(index):
+    answers = ask(index, "When does Atlas run its full backup and how long does Beacon keep request logs?")
+    assert [a.source.file for a in answers] == ["Atlas.pdf", "Beacon.pdf"]
+    assert "02:00 UTC" in answers[0].text and "30 days" in answers[1].text

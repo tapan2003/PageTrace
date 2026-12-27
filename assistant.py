@@ -2,7 +2,9 @@
 from dataclasses import dataclass
 import re
 
-from query import repair
+from calculations import table_answer
+from fields import field_answer
+from query import alternate_query, canonical, repair
 from retrieval import Passage
 
 MIN_SCORE = 2.0
@@ -18,6 +20,7 @@ class Answer:
     searches: list[str]
     score: float
     generated: bool = False
+    calculated: bool = False
 
 
 def normalized(text):
@@ -27,21 +30,29 @@ def normalized(text):
 def answer_one(index, question):
     original = question
     searches = [question]
+    result = field_answer(index, question) or table_answer(index, question)
+    if result:
+        text, source = result
+        return Answer(original, text, source, searches, 0, calculated=True)
     hits = index.search(question)
     best, score = hits[0]
     if score < MIN_SCORE:
         vocabulary = index.lexical.vocabulary_
-        retry = repair(question, vocabulary)
+        retry = repair(alternate_query(question), vocabulary)
         if retry != question:
             question = retry
+            result = field_answer(index, question) or table_answer(index, question)
+            if result:
+                text, source = result
+                return Answer(original, text, source, searches + [retry], 0, calculated=True)
         else:
-            terms = re.findall(r"\b\w+\b", question.lower())
+            terms = re.findall(r"\b\w+\b", canonical(question))
             retry = " ".join(word for word in terms if word in vocabulary)
         if retry and retry != original.lower().rstrip("?"):
             searches.append(retry)
             more = index.search(retry, "hybrid")
             candidates = list(dict.fromkeys([p for p, _ in hits[:4]] + [p for p, _ in more[:4]]))
-            scores = index.models.rank(question, [p.text for p in candidates])
+            scores = index.models.rank(question, [index.search_text[p] for p in candidates])
             position = scores.argmax()
             best, score = candidates[position], float(scores[position])
     # A relevant sentence can be buried in an otherwise weak passage.
@@ -68,6 +79,24 @@ def answer_one(index, question):
     return Answer(original, evidence, best, searches, score)
 
 
+def related_questions(index, question):
+    """Expand a shared question about two sections or named documents."""
+    query = canonical(question)
+    parts = re.findall(r"\b(?:class|semester|section|chapter|unit|part) \d+\b", query)
+    if len(parts) == 2 and parts[0] != parts[1]:
+        return [" ".join(query.replace(other, "").replace(" and ", " ").split()) for other in reversed(parts)]
+    names = [name.rsplit(".", 1)[0] for name in {p.file for p in index.passages}]
+    mentioned = [name for name in names if re.search(rf"\b{re.escape(name)}\b", question, re.I)]
+    if len(mentioned) == 2 and re.search(r"\b(?:and|vs|versus|compare|both)\b", question, re.I):
+        ordered = sorted(mentioned, key=lambda name: question.lower().index(name.lower()))
+        shared = re.sub(r"\b(?:compare|both|versus|vs|and)\b", "", question, flags=re.I)
+        return [" ".join(re.sub(rf"\b{re.escape(other)}\b", "", shared, flags=re.I).split())
+                for other in reversed(ordered)]
+    return [question]
+
+
 def ask(index, question):
-    parts = re.split(r"(?<=\?)(?!\?)|\n+", question.strip())
-    return [answer_one(index, q.strip()) for q in parts if q.strip().strip("?")]
+    parts = re.split(r"(?<=\?)(?!\?)|\n+|\s+(?:and|also)\s+(?=(?:what|when|where|why|how|who|which|can|does|is|are)\b)",
+                     question.strip(), flags=re.I)
+    return [answer_one(index, q) for part in parts if part.strip().strip("?")
+            for q in related_questions(index, part.strip())]

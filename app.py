@@ -32,7 +32,7 @@ def show_answer(answer, position):
         st.text(answer.text)
         if answer.source:
             source = answer.source
-            method = "Generated answer" if answer.generated else "Direct excerpt"
+            method = "Document evidence" if answer.calculated else "Generated answer" if answer.generated else "Direct excerpt"
             st.caption(f"{method} · {source.file} · Page {source.page}")
             with st.expander("Show supporting passage"):
                 st.text(source.text)
@@ -42,7 +42,10 @@ def show_answer(answer, position):
                                    file_name=source.file, mime="application/pdf", on_click="ignore")
         with st.expander("Search details"):
             st.text("\n".join(answer.searches))
-            st.caption(f"Reranker score {answer.score:.2f} · Search attempts {len(answer.searches)}")
+            if answer.calculated:
+                st.caption("Matched against document headings and labeled values.")
+            else:
+                st.caption(f"Reranker score {answer.score:.2f} · Search attempts {len(answer.searches)}")
 
 
 with st.sidebar:

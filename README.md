@@ -31,6 +31,12 @@ Try *How much RAM does Cedar require?* to see how the app handles a missing answ
 
 Each session has its own in-memory collection. Indexing a new set of PDFs replaces the current collection. Select **Clear collection** to remove it.
 
+## Questions across pages
+
+The app uses a PDF's contents page when it maps section names to page numbers. It can match numbered headings such as Section II and Section 2, and read short labeled values from forms. Ask two questions joined by “and” to get separate answers with their own sources.
+
+For supported numeric tables, try *Which team spent the most?*, *What was the average cost?* or *How many hours in total?* The app shows the source rows and calculation. It asks for the missing scale when it cannot determine a percentage. For CBSE marksheets with subject scores out of 100, it labels that assumption explicitly.
+
 ## Evaluation
 
 The [demo benchmark](results.json) uses 50 prompts across three fictional manuals. The 40 answerable prompts cover 50 facts. The app returned the expected value and page for all 50 facts and declined the 10 unsupported questions.
@@ -39,10 +45,10 @@ The [Python benchmark](python_results.json) tests retrieval on 15 questions acro
 
 | Retrieval method | Demo top-1 | Demo top-3 | Python top-1 | Python top-3 | Python median search |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| TF-IDF | 48/50 | 48/50 | 5/15 | 8/15 | 7.2 ms |
-| MiniLM | 48/50 | 50/50 | 8/15 | 12/15 | 17.0 ms |
-| Hybrid | 48/50 | 50/50 | 7/15 | 8/15 | 16.4 ms |
-| Hybrid + reranking | 50/50 | 50/50 | 9/15 | 12/15 | 567.6 ms |
+| TF-IDF | 47/50 | 48/50 | 5/15 | 7/15 | 6.1 ms |
+| MiniLM | 50/50 | 50/50 | 9/15 | 12/15 | 12.7 ms |
+| Hybrid | 49/50 | 50/50 | 9/15 | 9/15 | 12.8 ms |
+| Hybrid + reranking | 50/50 | 50/50 | 10/15 | 12/15 | 266.3 ms |
 
 Top-1 and top-3 count how often the labeled page appears first or among the first three distinct pages. Search time excludes indexing and answer generation. Both sets were used during development. The Python benchmark measures retrieval only.
 
@@ -60,6 +66,7 @@ The Python benchmark downloads the documentation archive on first use. Check the
 ## Limitations
 
 - Scanned PDFs require OCR before indexing.
+- Table extraction relies on aligned text and recognizable column headers. Check the cited page for merged cells, multi-page tables and irregular layouts.
 - The app works best for short factual questions. A question mark is optional. Separate multiple questions with a question mark or a new line.
 - A weak search can trigger a retry for joined words and likely typos. Check **Search details** to see what the app searched for.
 - Answers that require combining details from several pages may be incomplete.
