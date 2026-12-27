@@ -1,62 +1,41 @@
-# Advanced RAG for technical PDFs
+# Advanced RAG
 
-Ask questions across several PDFs and open the exact source page for each answer. The app runs locally on a CPU. It uses Qdrant for search and FLAN-T5 for short answers. No API key is needed.
+A local question-answering app for technical PDFs. Upload multiple documents, ask a question and inspect the cited passage and original PDF page in Streamlit.
+
+The app uses Qdrant for keyword and semantic search, a MiniLM cross-encoder for reranking and FLAN-T5 for short answers. It runs on a CPU without an API key.
 
 ![Example answer with a cited PDF passage](ui.png)
 
-## Run locally
+## Quick start
 
-Use Python 3.11. From the project folder in PowerShell:
+Install Python 3.11 and Git. In PowerShell, run:
 
 ```powershell
+git clone https://github.com/tapan2003/Advanced-RAG.git
+cd Advanced-RAG
 python -m venv .venv
 .\.venv\Scripts\python -m pip install -r requirements.txt
 .\.venv\Scripts\python download_models.py
 .\.venv\Scripts\python -m streamlit run app.py --server.address 127.0.0.1
 ```
 
-The first download needs internet access and about 145 MB of disk space. Model files are cached under `models/`. Documents stay in the current session's in-memory collection. Reloading the browser may reset the session.
+The first run downloads about 145 MB of model files. Open [localhost:8501](http://127.0.0.1:8501) once Streamlit starts.
 
-Select **Load demo manuals** or upload text-based PDFs and select **Index PDFs**. Try:
+## Try the app
 
-- When does Atlas run its full backup?
-- How long does Beacon retain request logs? What is the time limit for a Cedar job?
-- How much RAM does Cedar require?
+1. Select **Load demo manuals**, or upload text-based PDFs and select **Index PDFs**.
+2. For the demo, ask *When does Atlas run its full backup?* and select **Find answer**.
+3. Expand **Show supporting passage** and select **Preview PDF page** to verify the answer on page 1 of `Atlas.pdf`.
 
-Open **Show supporting passage** to inspect the quote and preview the PDF page. **Search details** shows the queries and the top relevance score.
+Try *How much RAM does Cedar require?* to see how the app handles a missing answer. **Search details** shows the queries and the top relevance score.
 
-## Design decisions
-
-| Choice | Why | Trade-off |
-| --- | --- | --- |
-| PDFium | Extract text and preview the same page with one library. | Scanned pages need OCR first. Multi-column layouts can scramble reading order. |
-| 120 words per chunk, 20 overlapping | Keep context around boundaries while fitting most passages in MiniLM's 256-token input. Stay within one page for clean citations. | A long sentence or table can still split. Overlap duplicates some text. |
-| Qdrant local mode | Store dense and sparse vectors together with file, page and text metadata. Each session gets its own collection. | A small local collection is easy to run. It uses memory and is rebuilt when files change. |
-| TF-IDF and MiniLM | TF-IDF handles exact terms such as `filemode`. The 384-dimensional embeddings help with paraphrases. | TF-IDF needs a corpus vocabulary. Dense retrieval can confuse related concepts. |
-| Reciprocal rank fusion | Add `1 / (60 + rank)` for each list containing a passage. This avoids mixing sparse dot products with dense cosine scores. | The constant 60 is a conventional starting point. Equal weighting can push down a strong match from just one route. |
-| Cross-encoder reranking | Score the question and each candidate jointly with MS MARCO MiniLM. Only rerank the best eight fused passages. | This is the slowest retrieval step. Doubling the candidate pool made the Python test slower without improving its top-page count. |
-| One search retry | A weak passage score triggers a second search using terms present in the collection. Rerank the combined candidates against the original question. | A retry can recover a missed match but cannot supply missing facts. |
-| Sentence check and FLAN-T5 | Rank sentences in the winning passage. Generate a short answer and require a matching span in the selected sentence. If the model invents text or repeats the query, show the sentence instead. | A real quote can still be incomplete or irrelevant. The app can miss an answer spread across several sentences. |
-| Quantized ONNX models | Run the full pipeline on a laptop without a GPU or cloud API. | Smaller models can be less accurate, especially for complex questions. |
-
-The passage and sentence cutoffs are 2.0 and 1.0 on the reranker's raw scores. These are heuristics chosen during demo testing. They are not probabilities. For a new domain, tune them on separate labeled questions and check the rate of unsupported answers.
+Each session has its own in-memory collection. Indexing a new set of PDFs replaces the current collection. Select **Clear collection** to remove it.
 
 ## Evaluation
 
-```powershell
-.\.venv\Scripts\python -m pip install pytest
-.\.venv\Scripts\python -m pytest -q
-.\.venv\Scripts\python evaluate.py
-.\.venv\Scripts\python evaluate.py --python-docs
-```
+The [demo benchmark](results.json) uses 50 prompts across three fictional manuals. The 40 answerable prompts cover 50 facts. The app returned the expected value and page for all 50 facts and declined the 10 unsupported questions.
 
-The first benchmark uses three fictional manuals generated by [demo.py](demo.py). It has 30 single questions, ten pairs of explicit questions and ten questions with missing answers. The 40 answerable prompts contain 50 individual facts. The answer check looks for the expected value in the output and checks the cited page separately. It does not assess every aspect of answer quality.
-
-The second benchmark downloads the [Python documentation PDF archive](https://docs.python.org/3.12/download.html) and indexes the tutorial and the logging, sorting and argparse guides. The labels refer to PDF page numbers in Python 3.12.11. The archive can change, so check the version before comparing scores. We measure retrieval only on this set.
-
-Top-1 counts the expected page at rank one. Top-3 counts a match among the first three distinct pages. Each question has one labeled page, so valid alternatives can be counted as misses. Search times exclude indexing and answer generation. The test sets are small and were used during development.
-
-### Results on this laptop
+The [Python benchmark](python_results.json) tests retrieval on 15 questions across 794 passages from four [Python 3.12.11 documentation PDFs](https://docs.python.org/3.12/download.html).
 
 | Retrieval method | Demo top-1 | Demo top-3 | Python top-1 | Python top-3 | Python median search |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -65,13 +44,24 @@ Top-1 counts the expected page at rank one. Top-3 counts a match among the first
 | Hybrid | 48/50 | 50/50 | 7/15 | 8/15 | 16.4 ms |
 | Hybrid + reranking | 50/50 | 50/50 | 9/15 | 12/15 | 567.6 ms |
 
-The demo returned the expected value and cited the expected page for all 50 facts. It declined all ten unanswerable questions. Median end-to-end time was 257 ms per prompt. These are development examples, so the results are optimistic. See [demo results](results.json) and [Python results](python_results.json).
+Top-1 and top-3 count how often the labeled page appears first or among the first three distinct pages. Search time excludes indexing and answer generation. Both sets were used during development. The Python benchmark measures retrieval only.
 
-The Python guides produced 794 passages. Dense search alone matched the full pipeline's top-3 result at a fraction of the cost. Reranking put one more correct page first, which matters here because the reader only uses the best passage. Hybrid search alone performed worse than dense search. A useful follow-up would be to compare dense search plus reranking against the full pipeline on more questions.
+### Reproduce the results
 
-## Limits
+```powershell
+.\.venv\Scripts\python -m pip install pytest
+.\.venv\Scripts\python -m pytest -q
+.\.venv\Scripts\python evaluate.py
+.\.venv\Scripts\python evaluate.py --python-docs
+```
 
-The app handles separate questions ending in question marks. It cannot reliably combine facts across documents in one complex question. The local model is best for short factual answers. Use the source preview to verify important details.
+The Python benchmark downloads the documentation archive on first use. Check the release version before comparing page numbers.
+
+## Limitations
+
+- Scanned PDFs require OCR before indexing.
+- The app works best for short factual questions. For multiple questions, end each one with a question mark.
+- Answers that require combining details from several pages may be incomplete.
 
 ## Models
 
