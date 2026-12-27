@@ -1,0 +1,1247 @@
+[
+  {
+    "question": "What severity does the logging module use by default?",
+    "expected": [
+      [
+        "howto-logging.pdf",
+        2,
+        ""
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "howto-logging.pdf",
+              12
+            ],
+            [
+              "howto-logging.pdf",
+              1
+            ],
+            [
+              "howto-logging.pdf",
+              6
+            ]
+          ],
+          "ms": 10.53
+        },
+        "dense": {
+          "pages": [
+            [
+              "howto-logging.pdf",
+              7
+            ],
+            [
+              "howto-logging.pdf",
+              1
+            ],
+            [
+              "howto-logging.pdf",
+              12
+            ]
+          ],
+          "ms": 14.36
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "howto-logging.pdf",
+              1
+            ],
+            [
+              "howto-logging.pdf",
+              7
+            ],
+            [
+              "howto-logging.pdf",
+              12
+            ]
+          ],
+          "ms": 13.24
+        },
+        "rerank": {
+          "pages": [
+            [
+              "howto-logging.pdf",
+              9
+            ],
+            [
+              "howto-logging.pdf",
+              12
+            ],
+            [
+              "howto-logging.pdf",
+              6
+            ]
+          ],
+          "ms": 434.7,
+          "score": 2.6
+        }
+      }
+    ]
+  },
+  {
+    "question": "How do I overwrite a log file instead of appending to it?",
+    "expected": [
+      [
+        "howto-logging.pdf",
+        4,
+        ""
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "tutorial.pdf",
+              31
+            ],
+            [
+              "howto-logging.pdf",
+              8
+            ],
+            [
+              "howto-logging.pdf",
+              3
+            ]
+          ],
+          "ms": 6.9
+        },
+        "dense": {
+          "pages": [
+            [
+              "howto-logging.pdf",
+              1
+            ],
+            [
+              "howto-logging.pdf",
+              3
+            ],
+            [
+              "howto-logging.pdf",
+              4
+            ]
+          ],
+          "ms": 17.44
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "tutorial.pdf",
+              31
+            ],
+            [
+              "howto-logging.pdf",
+              1
+            ],
+            [
+              "howto-logging.pdf",
+              8
+            ]
+          ],
+          "ms": 17.03
+        },
+        "rerank": {
+          "pages": [
+            [
+              "howto-logging.pdf",
+              4
+            ],
+            [
+              "tutorial.pdf",
+              31
+            ],
+            [
+              "howto-logging.pdf",
+              8
+            ]
+          ],
+          "ms": 566.6,
+          "score": -0.41
+        }
+      }
+    ]
+  },
+  {
+    "question": "What placeholder includes the time of an event in a log message?",
+    "expected": [
+      [
+        "howto-logging.pdf",
+        5,
+        ""
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "howto-logging.pdf",
+              9
+            ],
+            [
+              "howto-logging.pdf",
+              8
+            ],
+            [
+              "howto-logging.pdf",
+              5
+            ]
+          ],
+          "ms": 7.2
+        },
+        "dense": {
+          "pages": [
+            [
+              "howto-logging.pdf",
+              5
+            ],
+            [
+              "howto-logging.pdf",
+              9
+            ],
+            [
+              "howto-logging.pdf",
+              12
+            ]
+          ],
+          "ms": 18.42
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "howto-logging.pdf",
+              5
+            ],
+            [
+              "howto-logging.pdf",
+              9
+            ],
+            [
+              "howto-logging.pdf",
+              6
+            ]
+          ],
+          "ms": 16.44
+        },
+        "rerank": {
+          "pages": [
+            [
+              "howto-logging.pdf",
+              5
+            ],
+            [
+              "howto-logging.pdf",
+              9
+            ],
+            [
+              "howto-logging.pdf",
+              6
+            ]
+          ],
+          "ms": 567.62,
+          "score": 1.81
+        }
+      }
+    ]
+  },
+  {
+    "question": "Which logger method should only be called inside an exception handler?",
+    "expected": [
+      [
+        "howto-logging.pdf",
+        8,
+        ""
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "howto-logging.pdf",
+              8
+            ],
+            [
+              "howto-logging.pdf",
+              2
+            ],
+            [
+              "howto-logging.pdf",
+              13
+            ]
+          ],
+          "ms": 7.24
+        },
+        "dense": {
+          "pages": [
+            [
+              "howto-logging.pdf",
+              15
+            ],
+            [
+              "howto-logging.pdf",
+              8
+            ],
+            [
+              "howto-logging.pdf",
+              7
+            ]
+          ],
+          "ms": 16.76
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "howto-logging.pdf",
+              8
+            ],
+            [
+              "howto-logging.pdf",
+              2
+            ],
+            [
+              "howto-logging.pdf",
+              7
+            ]
+          ],
+          "ms": 16.78
+        },
+        "rerank": {
+          "pages": [
+            [
+              "howto-logging.pdf",
+              8
+            ],
+            [
+              "howto-logging.pdf",
+              2
+            ],
+            [
+              "howto-logging.pdf",
+              13
+            ]
+          ],
+          "ms": 372.13,
+          "score": 4.93
+        }
+      }
+    ]
+  },
+  {
+    "question": "What happens to the relative order of equal keys when sorting?",
+    "expected": [
+      [
+        "howto-sorting.pdf",
+        3,
+        ""
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "howto-sorting.pdf",
+              5
+            ],
+            [
+              "howto-logging.pdf",
+              1
+            ],
+            [
+              "tutorial.pdf",
+              45
+            ]
+          ],
+          "ms": 6.07
+        },
+        "dense": {
+          "pages": [
+            [
+              "howto-sorting.pdf",
+              5
+            ],
+            [
+              "howto-sorting.pdf",
+              3
+            ],
+            [
+              "tutorial.pdf",
+              129
+            ]
+          ],
+          "ms": 15.46
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "howto-sorting.pdf",
+              5
+            ],
+            [
+              "tutorial.pdf",
+              45
+            ],
+            [
+              "howto-logging.pdf",
+              1
+            ]
+          ],
+          "ms": 14.97
+        },
+        "rerank": {
+          "pages": [
+            [
+              "howto-sorting.pdf",
+              5
+            ],
+            [
+              "howto-sorting.pdf",
+              3
+            ],
+            [
+              "tutorial.pdf",
+              45
+            ]
+          ],
+          "ms": 579.4,
+          "score": 3.69
+        }
+      }
+    ]
+  },
+  {
+    "question": "How do I sort a list from highest to lowest?",
+    "expected": [
+      [
+        "howto-sorting.pdf",
+        3,
+        ""
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "howto-logging.pdf",
+              7
+            ],
+            [
+              "tutorial.pdf",
+              48
+            ],
+            [
+              "howto-sorting.pdf",
+              4
+            ]
+          ],
+          "ms": 7.67
+        },
+        "dense": {
+          "pages": [
+            [
+              "howto-sorting.pdf",
+              1
+            ],
+            [
+              "tutorial.pdf",
+              39
+            ],
+            [
+              "howto-sorting.pdf",
+              4
+            ]
+          ],
+          "ms": 17.12
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "howto-sorting.pdf",
+              4
+            ],
+            [
+              "tutorial.pdf",
+              39
+            ],
+            [
+              "howto-logging.pdf",
+              7
+            ]
+          ],
+          "ms": 16.53
+        },
+        "rerank": {
+          "pages": [
+            [
+              "howto-sorting.pdf",
+              1
+            ],
+            [
+              "tutorial.pdf",
+              39
+            ],
+            [
+              "tutorial.pdf",
+              102
+            ]
+          ],
+          "ms": 642.25,
+          "score": -0.94
+        }
+      }
+    ]
+  },
+  {
+    "question": "Which helper from operator can sort tuples by their second element?",
+    "expected": [
+      [
+        "howto-sorting.pdf",
+        3,
+        ""
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "tutorial.pdf",
+              129
+            ],
+            [
+              "tutorial.pdf",
+              39
+            ],
+            [
+              "howto-sorting.pdf",
+              4
+            ]
+          ],
+          "ms": 8.19
+        },
+        "dense": {
+          "pages": [
+            [
+              "howto-sorting.pdf",
+              3
+            ],
+            [
+              "howto-sorting.pdf",
+              2
+            ],
+            [
+              "howto-sorting.pdf",
+              4
+            ]
+          ],
+          "ms": 18.21
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "howto-sorting.pdf",
+              2
+            ],
+            [
+              "howto-sorting.pdf",
+              4
+            ],
+            [
+              "tutorial.pdf",
+              44
+            ]
+          ],
+          "ms": 17.74
+        },
+        "rerank": {
+          "pages": [
+            [
+              "howto-sorting.pdf",
+              4
+            ],
+            [
+              "howto-sorting.pdf",
+              3
+            ],
+            [
+              "tutorial.pdf",
+              44
+            ]
+          ],
+          "ms": 624.72,
+          "score": -2.55
+        }
+      }
+    ]
+  },
+  {
+    "question": "How do I use a key function to sort strings ignoring case?",
+    "expected": [
+      [
+        "howto-sorting.pdf",
+        2,
+        ""
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "tutorial.pdf",
+              129
+            ],
+            [
+              "howto-sorting.pdf",
+              2
+            ],
+            [
+              "howto-sorting.pdf",
+              4
+            ]
+          ],
+          "ms": 6.94
+        },
+        "dense": {
+          "pages": [
+            [
+              "howto-sorting.pdf",
+              2
+            ],
+            [
+              "tutorial.pdf",
+              129
+            ],
+            [
+              "howto-sorting.pdf",
+              3
+            ]
+          ],
+          "ms": 16.26
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "tutorial.pdf",
+              129
+            ],
+            [
+              "howto-sorting.pdf",
+              2
+            ],
+            [
+              "howto-sorting.pdf",
+              5
+            ]
+          ],
+          "ms": 16.17
+        },
+        "rerank": {
+          "pages": [
+            [
+              "tutorial.pdf",
+              129
+            ],
+            [
+              "howto-sorting.pdf",
+              2
+            ],
+            [
+              "howto-sorting.pdf",
+              5
+            ]
+          ],
+          "ms": 567.68,
+          "score": 3.17
+        }
+      }
+    ]
+  },
+  {
+    "question": "How do I turn a command line flag into a boolean with argparse?",
+    "expected": [
+      [
+        "howto-argparse.pdf",
+        5,
+        ""
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "howto-argparse.pdf",
+              13
+            ],
+            [
+              "howto-argparse.pdf",
+              1
+            ],
+            [
+              "howto-argparse.pdf",
+              6
+            ]
+          ],
+          "ms": 7.17
+        },
+        "dense": {
+          "pages": [
+            [
+              "howto-argparse.pdf",
+              6
+            ],
+            [
+              "howto-argparse.pdf",
+              4
+            ],
+            [
+              "howto-argparse.pdf",
+              5
+            ]
+          ],
+          "ms": 17.44
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "howto-argparse.pdf",
+              6
+            ],
+            [
+              "howto-argparse.pdf",
+              4
+            ],
+            [
+              "howto-argparse.pdf",
+              1
+            ]
+          ],
+          "ms": 16.42
+        },
+        "rerank": {
+          "pages": [
+            [
+              "howto-argparse.pdf",
+              6
+            ],
+            [
+              "howto-argparse.pdf",
+              13
+            ],
+            [
+              "howto-argparse.pdf",
+              1
+            ]
+          ],
+          "ms": 555.79,
+          "score": 3.16
+        }
+      }
+    ]
+  },
+  {
+    "question": "How can argparse restrict a verbosity option to a fixed set of values?",
+    "expected": [
+      [
+        "howto-argparse.pdf",
+        7,
+        ""
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "howto-argparse.pdf",
+              4
+            ],
+            [
+              "howto-argparse.pdf",
+              5
+            ],
+            [
+              "howto-argparse.pdf",
+              7
+            ]
+          ],
+          "ms": 8.08
+        },
+        "dense": {
+          "pages": [
+            [
+              "howto-argparse.pdf",
+              6
+            ],
+            [
+              "howto-argparse.pdf",
+              4
+            ],
+            [
+              "howto-argparse.pdf",
+              12
+            ]
+          ],
+          "ms": 20.58
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "howto-argparse.pdf",
+              4
+            ],
+            [
+              "howto-argparse.pdf",
+              5
+            ],
+            [
+              "howto-argparse.pdf",
+              9
+            ]
+          ],
+          "ms": 20.23
+        },
+        "rerank": {
+          "pages": [
+            [
+              "howto-argparse.pdf",
+              7
+            ],
+            [
+              "howto-argparse.pdf",
+              5
+            ],
+            [
+              "howto-argparse.pdf",
+              9
+            ]
+          ],
+          "ms": 603.29,
+          "score": 3.72
+        }
+      }
+    ]
+  },
+  {
+    "question": "How can I make argparse read an argument as an integer?",
+    "expected": [
+      [
+        "howto-argparse.pdf",
+        4,
+        ""
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "howto-argparse.pdf",
+              4
+            ],
+            [
+              "howto-argparse.pdf",
+              3
+            ],
+            [
+              "howto-argparse.pdf",
+              5
+            ]
+          ],
+          "ms": 6.22
+        },
+        "dense": {
+          "pages": [
+            [
+              "howto-argparse.pdf",
+              4
+            ],
+            [
+              "howto-argparse.pdf",
+              14
+            ],
+            [
+              "howto-argparse.pdf",
+              1
+            ]
+          ],
+          "ms": 15.61
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "howto-argparse.pdf",
+              4
+            ],
+            [
+              "howto-argparse.pdf",
+              1
+            ],
+            [
+              "howto-argparse.pdf",
+              3
+            ]
+          ],
+          "ms": 16.21
+        },
+        "rerank": {
+          "pages": [
+            [
+              "howto-argparse.pdf",
+              4
+            ],
+            [
+              "howto-argparse.pdf",
+              3
+            ],
+            [
+              "howto-argparse.pdf",
+              14
+            ]
+          ],
+          "ms": 559.95,
+          "score": 6.52
+        }
+      }
+    ]
+  },
+  {
+    "question": "Why does a function keep accumulating items in a default list?",
+    "expected": [
+      [
+        "tutorial.pdf",
+        31,
+        ""
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "tutorial.pdf",
+              18
+            ],
+            [
+              "tutorial.pdf",
+              55
+            ],
+            [
+              "tutorial.pdf",
+              125
+            ]
+          ],
+          "ms": 6.57
+        },
+        "dense": {
+          "pages": [
+            [
+              "tutorial.pdf",
+              31
+            ],
+            [
+              "tutorial.pdf",
+              40
+            ],
+            [
+              "tutorial.pdf",
+              25
+            ]
+          ],
+          "ms": 15.7
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "tutorial.pdf",
+              31
+            ],
+            [
+              "tutorial.pdf",
+              25
+            ],
+            [
+              "tutorial.pdf",
+              18
+            ]
+          ],
+          "ms": 15.97
+        },
+        "rerank": {
+          "pages": [
+            [
+              "tutorial.pdf",
+              31
+            ],
+            [
+              "tutorial.pdf",
+              25
+            ],
+            [
+              "tutorial.pdf",
+              40
+            ]
+          ],
+          "ms": 415.66,
+          "score": -2.03
+        }
+      }
+    ]
+  },
+  {
+    "question": "What is the concise syntax for constructing a list of squares?",
+    "expected": [
+      [
+        "tutorial.pdf",
+        41,
+        ""
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "tutorial.pdf",
+              41
+            ],
+            [
+              "tutorial.pdf",
+              18
+            ],
+            [
+              "tutorial.pdf",
+              19
+            ]
+          ],
+          "ms": 6.42
+        },
+        "dense": {
+          "pages": [
+            [
+              "tutorial.pdf",
+              41
+            ],
+            [
+              "tutorial.pdf",
+              18
+            ],
+            [
+              "tutorial.pdf",
+              19
+            ]
+          ],
+          "ms": 15.82
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "tutorial.pdf",
+              41
+            ],
+            [
+              "tutorial.pdf",
+              18
+            ],
+            [
+              "tutorial.pdf",
+              19
+            ]
+          ],
+          "ms": 15.47
+        },
+        "rerank": {
+          "pages": [
+            [
+              "tutorial.pdf",
+              41
+            ],
+            [
+              "tutorial.pdf",
+              18
+            ],
+            [
+              "tutorial.pdf",
+              88
+            ]
+          ],
+          "ms": 610.02,
+          "score": 5.45
+        }
+      }
+    ]
+  },
+  {
+    "question": "Can a tuple be used as a dictionary key?",
+    "expected": [
+      [
+        "tutorial.pdf",
+        45,
+        ""
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "tutorial.pdf",
+              45
+            ],
+            [
+              "tutorial.pdf",
+              130
+            ],
+            [
+              "howto-sorting.pdf",
+              5
+            ]
+          ],
+          "ms": 8.08
+        },
+        "dense": {
+          "pages": [
+            [
+              "tutorial.pdf",
+              45
+            ],
+            [
+              "tutorial.pdf",
+              44
+            ],
+            [
+              "tutorial.pdf",
+              130
+            ]
+          ],
+          "ms": 20.29
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "tutorial.pdf",
+              45
+            ],
+            [
+              "tutorial.pdf",
+              130
+            ],
+            [
+              "howto-logging.pdf",
+              11
+            ]
+          ],
+          "ms": 19.26
+        },
+        "rerank": {
+          "pages": [
+            [
+              "tutorial.pdf",
+              45
+            ],
+            [
+              "tutorial.pdf",
+              130
+            ],
+            [
+              "tutorial.pdf",
+              44
+            ]
+          ],
+          "ms": 544.13,
+          "score": 9.54
+        }
+      }
+    ]
+  },
+  {
+    "question": "How do I create an isolated environment using venv?",
+    "expected": [
+      [
+        "tutorial.pdf",
+        105,
+        ""
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "tutorial.pdf",
+              105
+            ],
+            [
+              "tutorial.pdf",
+              136
+            ],
+            [
+              "tutorial.pdf",
+              3
+            ]
+          ],
+          "ms": 7.05
+        },
+        "dense": {
+          "pages": [
+            [
+              "tutorial.pdf",
+              105
+            ],
+            [
+              "tutorial.pdf",
+              5
+            ],
+            [
+              "tutorial.pdf",
+              108
+            ]
+          ],
+          "ms": 17.0
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "tutorial.pdf",
+              105
+            ],
+            [
+              "tutorial.pdf",
+              136
+            ],
+            [
+              "tutorial.pdf",
+              106
+            ]
+          ],
+          "ms": 15.44
+        },
+        "rerank": {
+          "pages": [
+            [
+              "tutorial.pdf",
+              105
+            ],
+            [
+              "tutorial.pdf",
+              136
+            ],
+            [
+              "tutorial.pdf",
+              106
+            ]
+          ],
+          "ms": 586.15,
+          "score": 6.29
+        }
+      }
+    ]
+  }
+]

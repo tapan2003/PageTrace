@@ -1,0 +1,5641 @@
+[
+  {
+    "question": "When does Atlas run its full backup?",
+    "expected": [
+      [
+        "Atlas.pdf",
+        1,
+        "02:00 UTC"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              1
+            ],
+            [
+              "Atlas.pdf",
+              9
+            ],
+            [
+              "Cedar.pdf",
+              5
+            ]
+          ],
+          "ms": 2.99
+        },
+        "dense": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              1
+            ],
+            [
+              "Atlas.pdf",
+              2
+            ],
+            [
+              "Atlas.pdf",
+              10
+            ]
+          ],
+          "ms": 8.53
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              1
+            ],
+            [
+              "Atlas.pdf",
+              9
+            ],
+            [
+              "Atlas.pdf",
+              10
+            ]
+          ],
+          "ms": 7.57
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              1
+            ],
+            [
+              "Atlas.pdf",
+              2
+            ],
+            [
+              "Atlas.pdf",
+              9
+            ]
+          ],
+          "ms": 119.09,
+          "score": 9.18
+        }
+      }
+    ],
+    "answer_ms": 256.31,
+    "answers": [
+      {
+        "text": "02:00 UTC",
+        "page": [
+          "Atlas.pdf",
+          1
+        ],
+        "generated": true,
+        "searches": [
+          "When does Atlas run its full backup?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "How long does Atlas keep daily snapshots?",
+    "expected": [
+      [
+        "Atlas.pdf",
+        2,
+        "14 days"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              2
+            ],
+            [
+              "Beacon.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ]
+          ],
+          "ms": 2.08
+        },
+        "dense": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              2
+            ],
+            [
+              "Atlas.pdf",
+              1
+            ],
+            [
+              "Atlas.pdf",
+              10
+            ]
+          ],
+          "ms": 8.89
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              2
+            ],
+            [
+              "Atlas.pdf",
+              10
+            ],
+            [
+              "Atlas.pdf",
+              9
+            ]
+          ],
+          "ms": 9.08
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              2
+            ],
+            [
+              "Atlas.pdf",
+              1
+            ],
+            [
+              "Atlas.pdf",
+              10
+            ]
+          ],
+          "ms": 127.65,
+          "score": 10.13
+        }
+      }
+    ],
+    "answer_ms": 202.0,
+    "answers": [
+      {
+        "text": "14 days",
+        "page": [
+          "Atlas.pdf",
+          2
+        ],
+        "generated": true,
+        "searches": [
+          "How long does Atlas keep daily snapshots?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "Which identifier do I need to recover an Atlas database?",
+    "expected": [
+      [
+        "Atlas.pdf",
+        3,
+        "snapshot identifier"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              3
+            ],
+            [
+              "Cedar.pdf",
+              4
+            ],
+            [
+              "Atlas.pdf",
+              9
+            ]
+          ],
+          "ms": 2.49
+        },
+        "dense": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              3
+            ],
+            [
+              "Atlas.pdf",
+              5
+            ],
+            [
+              "Atlas.pdf",
+              7
+            ]
+          ],
+          "ms": 14.13
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              3
+            ],
+            [
+              "Atlas.pdf",
+              5
+            ],
+            [
+              "Atlas.pdf",
+              2
+            ]
+          ],
+          "ms": 9.5
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              3
+            ],
+            [
+              "Atlas.pdf",
+              2
+            ],
+            [
+              "Atlas.pdf",
+              5
+            ]
+          ],
+          "ms": 142.1,
+          "score": 7.74
+        }
+      }
+    ],
+    "answer_ms": 361.16,
+    "answers": [
+      {
+        "text": "To recover an Atlas database, select Restore in the console and enter the snapshot identifier.",
+        "page": [
+          "Atlas.pdf",
+          3
+        ],
+        "generated": false,
+        "searches": [
+          "Which identifier do I need to recover an Atlas database?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "Who can hand over control of an Atlas workspace?",
+    "expected": [
+      [
+        "Atlas.pdf",
+        4,
+        "owner"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              4
+            ],
+            [
+              "Cedar.pdf",
+              4
+            ],
+            [
+              "Atlas.pdf",
+              9
+            ]
+          ],
+          "ms": 2.15
+        },
+        "dense": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              4
+            ],
+            [
+              "Atlas.pdf",
+              10
+            ],
+            [
+              "Atlas.pdf",
+              8
+            ]
+          ],
+          "ms": 10.28
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              4
+            ],
+            [
+              "Atlas.pdf",
+              9
+            ],
+            [
+              "Atlas.pdf",
+              6
+            ]
+          ],
+          "ms": 9.41
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              4
+            ],
+            [
+              "Atlas.pdf",
+              9
+            ],
+            [
+              "Atlas.pdf",
+              6
+            ]
+          ],
+          "ms": 119.66,
+          "score": 4.29
+        }
+      }
+    ],
+    "answer_ms": 258.04,
+    "answers": [
+      {
+        "text": "Atlas owner",
+        "page": [
+          "Atlas.pdf",
+          4
+        ],
+        "generated": true,
+        "searches": [
+          "Who can hand over control of an Atlas workspace?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "Which file format does Atlas accept for batch uploads?",
+    "expected": [
+      [
+        "Atlas.pdf",
+        5,
+        "CSV"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              5
+            ],
+            [
+              "Atlas.pdf",
+              8
+            ],
+            [
+              "Atlas.pdf",
+              2
+            ]
+          ],
+          "ms": 2.52
+        },
+        "dense": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              5
+            ],
+            [
+              "Atlas.pdf",
+              7
+            ],
+            [
+              "Atlas.pdf",
+              3
+            ]
+          ],
+          "ms": 11.95
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              5
+            ],
+            [
+              "Atlas.pdf",
+              8
+            ],
+            [
+              "Atlas.pdf",
+              2
+            ]
+          ],
+          "ms": 11.92
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              5
+            ],
+            [
+              "Atlas.pdf",
+              6
+            ],
+            [
+              "Atlas.pdf",
+              7
+            ]
+          ],
+          "ms": 170.85,
+          "score": 4.9
+        }
+      }
+    ],
+    "answer_ms": 240.11,
+    "answers": [
+      {
+        "text": "CSV",
+        "page": [
+          "Atlas.pdf",
+          5
+        ],
+        "generated": true,
+        "searches": [
+          "Which file format does Atlas accept for batch uploads?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "What is the maximum storage per Atlas workspace?",
+    "expected": [
+      [
+        "Atlas.pdf",
+        6,
+        "20 GB"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              6
+            ],
+            [
+              "Atlas.pdf",
+              9
+            ],
+            [
+              "Cedar.pdf",
+              9
+            ]
+          ],
+          "ms": 2.12
+        },
+        "dense": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              6
+            ],
+            [
+              "Atlas.pdf",
+              2
+            ],
+            [
+              "Atlas.pdf",
+              10
+            ]
+          ],
+          "ms": 8.64
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              6
+            ],
+            [
+              "Atlas.pdf",
+              4
+            ],
+            [
+              "Atlas.pdf",
+              9
+            ]
+          ],
+          "ms": 9.01
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              6
+            ],
+            [
+              "Atlas.pdf",
+              4
+            ],
+            [
+              "Atlas.pdf",
+              2
+            ]
+          ],
+          "ms": 117.39,
+          "score": 8.27
+        }
+      }
+    ],
+    "answer_ms": 229.72,
+    "answers": [
+      {
+        "text": "20 GB",
+        "page": [
+          "Atlas.pdf",
+          6
+        ],
+        "generated": true,
+        "searches": [
+          "What is the maximum storage per Atlas workspace?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "What format are Atlas audit records exported in?",
+    "expected": [
+      [
+        "Atlas.pdf",
+        7,
+        "JSON"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              7
+            ],
+            [
+              "Atlas.pdf",
+              9
+            ],
+            [
+              "Atlas.pdf",
+              5
+            ]
+          ],
+          "ms": 3.63
+        },
+        "dense": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              7
+            ],
+            [
+              "Atlas.pdf",
+              3
+            ],
+            [
+              "Atlas.pdf",
+              5
+            ]
+          ],
+          "ms": 14.69
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              7
+            ],
+            [
+              "Atlas.pdf",
+              3
+            ],
+            [
+              "Atlas.pdf",
+              5
+            ]
+          ],
+          "ms": 16.2
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              7
+            ],
+            [
+              "Atlas.pdf",
+              5
+            ],
+            [
+              "Atlas.pdf",
+              2
+            ]
+          ],
+          "ms": 193.95,
+          "score": 6.58
+        }
+      }
+    ],
+    "answer_ms": 206.02,
+    "answers": [
+      {
+        "text": "JSON",
+        "page": [
+          "Atlas.pdf",
+          7
+        ],
+        "generated": true,
+        "searches": [
+          "What format are Atlas audit records exported in?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "What protocol does Atlas use for single sign-on?",
+    "expected": [
+      [
+        "Atlas.pdf",
+        8,
+        "SAML"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              8
+            ],
+            [
+              "Atlas.pdf",
+              1
+            ],
+            [
+              "Atlas.pdf",
+              10
+            ]
+          ],
+          "ms": 2.07
+        },
+        "dense": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              8
+            ],
+            [
+              "Atlas.pdf",
+              10
+            ],
+            [
+              "Atlas.pdf",
+              7
+            ]
+          ],
+          "ms": 9.03
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              8
+            ],
+            [
+              "Atlas.pdf",
+              10
+            ],
+            [
+              "Atlas.pdf",
+              1
+            ]
+          ],
+          "ms": 9.64
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              8
+            ],
+            [
+              "Atlas.pdf",
+              5
+            ],
+            [
+              "Atlas.pdf",
+              1
+            ]
+          ],
+          "ms": 130.48,
+          "score": 8.66
+        }
+      }
+    ],
+    "answer_ms": 204.45,
+    "answers": [
+      {
+        "text": "SAML",
+        "page": [
+          "Atlas.pdf",
+          8
+        ],
+        "generated": true,
+        "searches": [
+          "What protocol does Atlas use for single sign-on?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "How does Atlas notify an administrator of a failed backup?",
+    "expected": [
+      [
+        "Atlas.pdf",
+        9,
+        "email"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              9
+            ],
+            [
+              "Cedar.pdf",
+              4
+            ],
+            [
+              "Atlas.pdf",
+              3
+            ]
+          ],
+          "ms": 2.02
+        },
+        "dense": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              9
+            ],
+            [
+              "Atlas.pdf",
+              1
+            ],
+            [
+              "Atlas.pdf",
+              3
+            ]
+          ],
+          "ms": 12.84
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              9
+            ],
+            [
+              "Atlas.pdf",
+              1
+            ],
+            [
+              "Atlas.pdf",
+              3
+            ]
+          ],
+          "ms": 11.78
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              9
+            ],
+            [
+              "Atlas.pdf",
+              1
+            ],
+            [
+              "Atlas.pdf",
+              3
+            ]
+          ],
+          "ms": 131.92,
+          "score": 6.98
+        }
+      }
+    ],
+    "answer_ms": 414.97,
+    "answers": [
+      {
+        "text": "Atlas sends backup failure alerts to the workspace administrator by email.",
+        "page": [
+          "Atlas.pdf",
+          9
+        ],
+        "generated": true,
+        "searches": [
+          "How does Atlas notify an administrator of a failed backup?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "When does Saturday maintenance start for Atlas?",
+    "expected": [
+      [
+        "Atlas.pdf",
+        10,
+        "03:30 UTC"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              7
+            ],
+            [
+              "Atlas.pdf",
+              5
+            ]
+          ],
+          "ms": 2.32
+        },
+        "dense": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              10
+            ],
+            [
+              "Atlas.pdf",
+              1
+            ],
+            [
+              "Atlas.pdf",
+              2
+            ]
+          ],
+          "ms": 8.08
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              10
+            ],
+            [
+              "Atlas.pdf",
+              2
+            ],
+            [
+              "Atlas.pdf",
+              5
+            ]
+          ],
+          "ms": 11.21
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              10
+            ],
+            [
+              "Atlas.pdf",
+              1
+            ],
+            [
+              "Atlas.pdf",
+              2
+            ]
+          ],
+          "ms": 125.13,
+          "score": 8.95
+        }
+      }
+    ],
+    "answer_ms": 322.91,
+    "answers": [
+      {
+        "text": "03:30 UTC",
+        "page": [
+          "Atlas.pdf",
+          10
+        ],
+        "generated": true,
+        "searches": [
+          "When does Saturday maintenance start for Atlas?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "What is the Beacon rate limit per minute?",
+    "expected": [
+      [
+        "Beacon.pdf",
+        1,
+        "120"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              1
+            ],
+            [
+              "Beacon.pdf",
+              6
+            ],
+            [
+              "Beacon.pdf",
+              7
+            ]
+          ],
+          "ms": 2.36
+        },
+        "dense": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              1
+            ],
+            [
+              "Beacon.pdf",
+              6
+            ],
+            [
+              "Beacon.pdf",
+              8
+            ]
+          ],
+          "ms": 15.9
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              1
+            ],
+            [
+              "Beacon.pdf",
+              6
+            ],
+            [
+              "Beacon.pdf",
+              4
+            ]
+          ],
+          "ms": 14.07
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              1
+            ],
+            [
+              "Beacon.pdf",
+              6
+            ],
+            [
+              "Beacon.pdf",
+              3
+            ]
+          ],
+          "ms": 158.57,
+          "score": 3.71
+        }
+      }
+    ],
+    "answer_ms": 236.01,
+    "answers": [
+      {
+        "text": "120 requests per minute",
+        "page": [
+          "Beacon.pdf",
+          1
+        ],
+        "generated": true,
+        "searches": [
+          "What is the Beacon rate limit per minute?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "Where do I rotate a Beacon API key?",
+    "expected": [
+      [
+        "Beacon.pdf",
+        2,
+        "Security"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              2
+            ],
+            [
+              "Beacon.pdf",
+              7
+            ],
+            [
+              "Beacon.pdf",
+              1
+            ]
+          ],
+          "ms": 2.39
+        },
+        "dense": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              2
+            ],
+            [
+              "Beacon.pdf",
+              7
+            ],
+            [
+              "Beacon.pdf",
+              1
+            ]
+          ],
+          "ms": 8.9
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              2
+            ],
+            [
+              "Beacon.pdf",
+              7
+            ],
+            [
+              "Beacon.pdf",
+              1
+            ]
+          ],
+          "ms": 9.86
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              2
+            ],
+            [
+              "Beacon.pdf",
+              1
+            ],
+            [
+              "Beacon.pdf",
+              7
+            ]
+          ],
+          "ms": 135.54,
+          "score": 8.72
+        }
+      }
+    ],
+    "answer_ms": 258.11,
+    "answers": [
+      {
+        "text": "The Security tab",
+        "page": [
+          "Beacon.pdf",
+          2
+        ],
+        "generated": true,
+        "searches": [
+          "Where do I rotate a Beacon API key?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "How long is a Beacon access token valid?",
+    "expected": [
+      [
+        "Beacon.pdf",
+        3,
+        "60 minutes"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              3
+            ],
+            [
+              "Beacon.pdf",
+              2
+            ],
+            [
+              "Beacon.pdf",
+              10
+            ]
+          ],
+          "ms": 2.93
+        },
+        "dense": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              3
+            ],
+            [
+              "Beacon.pdf",
+              8
+            ],
+            [
+              "Beacon.pdf",
+              2
+            ]
+          ],
+          "ms": 10.73
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              3
+            ],
+            [
+              "Beacon.pdf",
+              2
+            ],
+            [
+              "Beacon.pdf",
+              10
+            ]
+          ],
+          "ms": 10.12
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              3
+            ],
+            [
+              "Beacon.pdf",
+              2
+            ],
+            [
+              "Beacon.pdf",
+              8
+            ]
+          ],
+          "ms": 179.62,
+          "score": 8.74
+        }
+      }
+    ],
+    "answer_ms": 308.46,
+    "answers": [
+      {
+        "text": "60 minutes",
+        "page": [
+          "Beacon.pdf",
+          3
+        ],
+        "generated": true,
+        "searches": [
+          "How long is a Beacon access token valid?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "Which port must I open for secure Beacon traffic?",
+    "expected": [
+      [
+        "Beacon.pdf",
+        4,
+        "8443"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              4
+            ],
+            [
+              "Beacon.pdf",
+              1
+            ],
+            [
+              "Beacon.pdf",
+              6
+            ]
+          ],
+          "ms": 2.72
+        },
+        "dense": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              4
+            ],
+            [
+              "Beacon.pdf",
+              10
+            ],
+            [
+              "Beacon.pdf",
+              2
+            ]
+          ],
+          "ms": 13.98
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              4
+            ],
+            [
+              "Beacon.pdf",
+              1
+            ],
+            [
+              "Beacon.pdf",
+              2
+            ]
+          ],
+          "ms": 11.68
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              4
+            ],
+            [
+              "Beacon.pdf",
+              1
+            ],
+            [
+              "Beacon.pdf",
+              2
+            ]
+          ],
+          "ms": 148.51,
+          "score": 7.99
+        }
+      }
+    ],
+    "answer_ms": 237.79,
+    "answers": [
+      {
+        "text": "8443",
+        "page": [
+          "Beacon.pdf",
+          4
+        ],
+        "generated": true,
+        "searches": [
+          "Which port must I open for secure Beacon traffic?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "How many times will Beacon try a failed webhook again?",
+    "expected": [
+      [
+        "Beacon.pdf",
+        5,
+        "five"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              5
+            ],
+            [
+              "Beacon.pdf",
+              6
+            ],
+            [
+              "Beacon.pdf",
+              7
+            ]
+          ],
+          "ms": 2.5
+        },
+        "dense": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              5
+            ],
+            [
+              "Beacon.pdf",
+              8
+            ],
+            [
+              "Beacon.pdf",
+              1
+            ]
+          ],
+          "ms": 12.37
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              5
+            ],
+            [
+              "Beacon.pdf",
+              6
+            ],
+            [
+              "Beacon.pdf",
+              7
+            ]
+          ],
+          "ms": 11.92
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              5
+            ],
+            [
+              "Beacon.pdf",
+              6
+            ],
+            [
+              "Beacon.pdf",
+              7
+            ]
+          ],
+          "ms": 158.45,
+          "score": 8.15
+        }
+      }
+    ],
+    "answer_ms": 256.36,
+    "answers": [
+      {
+        "text": "Beacon retries failed webhook deliveries up to five times.",
+        "page": [
+          "Beacon.pdf",
+          5
+        ],
+        "generated": false,
+        "searches": [
+          "How many times will Beacon try a failed webhook again?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "What is the largest webhook payload Beacon supports?",
+    "expected": [
+      [
+        "Beacon.pdf",
+        6,
+        "2 MB"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              6
+            ],
+            [
+              "Beacon.pdf",
+              7
+            ],
+            [
+              "Beacon.pdf",
+              5
+            ]
+          ],
+          "ms": 3.22
+        },
+        "dense": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              6
+            ],
+            [
+              "Beacon.pdf",
+              5
+            ],
+            [
+              "Beacon.pdf",
+              7
+            ]
+          ],
+          "ms": 17.59
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              6
+            ],
+            [
+              "Beacon.pdf",
+              7
+            ],
+            [
+              "Beacon.pdf",
+              5
+            ]
+          ],
+          "ms": 18.69
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              6
+            ],
+            [
+              "Beacon.pdf",
+              7
+            ],
+            [
+              "Beacon.pdf",
+              5
+            ]
+          ],
+          "ms": 196.11,
+          "score": 5.9
+        }
+      }
+    ],
+    "answer_ms": 303.98,
+    "answers": [
+      {
+        "text": "2 MB",
+        "page": [
+          "Beacon.pdf",
+          6
+        ],
+        "generated": true,
+        "searches": [
+          "What is the largest webhook payload Beacon supports?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "Which algorithm signs Beacon webhooks?",
+    "expected": [
+      [
+        "Beacon.pdf",
+        7,
+        "HMAC-SHA256"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              7
+            ],
+            [
+              "Beacon.pdf",
+              9
+            ],
+            [
+              "Beacon.pdf",
+              4
+            ]
+          ],
+          "ms": 2.33
+        },
+        "dense": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              7
+            ],
+            [
+              "Beacon.pdf",
+              5
+            ],
+            [
+              "Beacon.pdf",
+              8
+            ]
+          ],
+          "ms": 11.11
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              7
+            ],
+            [
+              "Beacon.pdf",
+              5
+            ],
+            [
+              "Beacon.pdf",
+              4
+            ]
+          ],
+          "ms": 10.87
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              7
+            ],
+            [
+              "Beacon.pdf",
+              6
+            ],
+            [
+              "Beacon.pdf",
+              5
+            ]
+          ],
+          "ms": 128.99,
+          "score": 6.07
+        }
+      }
+    ],
+    "answer_ms": 243.3,
+    "answers": [
+      {
+        "text": "HMAC-SHA256",
+        "page": [
+          "Beacon.pdf",
+          7
+        ],
+        "generated": true,
+        "searches": [
+          "Which algorithm signs Beacon webhooks?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "How long does Beacon retain request logs?",
+    "expected": [
+      [
+        "Beacon.pdf",
+        8,
+        "30 days"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              8
+            ],
+            [
+              "Beacon.pdf",
+              10
+            ],
+            [
+              "Beacon.pdf",
+              3
+            ]
+          ],
+          "ms": 2.34
+        },
+        "dense": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              8
+            ],
+            [
+              "Beacon.pdf",
+              1
+            ],
+            [
+              "Beacon.pdf",
+              3
+            ]
+          ],
+          "ms": 8.38
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              8
+            ],
+            [
+              "Beacon.pdf",
+              3
+            ],
+            [
+              "Beacon.pdf",
+              10
+            ]
+          ],
+          "ms": 8.78
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              8
+            ],
+            [
+              "Beacon.pdf",
+              1
+            ],
+            [
+              "Beacon.pdf",
+              3
+            ]
+          ],
+          "ms": 118.56,
+          "score": 10.06
+        }
+      }
+    ],
+    "answer_ms": 193.39,
+    "answers": [
+      {
+        "text": "30 days",
+        "page": [
+          "Beacon.pdf",
+          8
+        ],
+        "generated": true,
+        "searches": [
+          "How long does Beacon retain request logs?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "What is the default page size for a Beacon list request?",
+    "expected": [
+      [
+        "Beacon.pdf",
+        9,
+        "50"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              9
+            ],
+            [
+              "Beacon.pdf",
+              8
+            ],
+            [
+              "Beacon.pdf",
+              4
+            ]
+          ],
+          "ms": 2.35
+        },
+        "dense": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              9
+            ],
+            [
+              "Beacon.pdf",
+              8
+            ],
+            [
+              "Beacon.pdf",
+              6
+            ]
+          ],
+          "ms": 11.0
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              9
+            ],
+            [
+              "Beacon.pdf",
+              8
+            ],
+            [
+              "Beacon.pdf",
+              4
+            ]
+          ],
+          "ms": 11.6
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              9
+            ],
+            [
+              "Beacon.pdf",
+              1
+            ],
+            [
+              "Beacon.pdf",
+              6
+            ]
+          ],
+          "ms": 146.38,
+          "score": 3.08
+        }
+      }
+    ],
+    "answer_ms": 227.03,
+    "answers": [
+      {
+        "text": "50 records",
+        "page": [
+          "Beacon.pdf",
+          9
+        ],
+        "generated": true,
+        "searches": [
+          "What is the default page size for a Beacon list request?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "Which path checks the health of Beacon?",
+    "expected": [
+      [
+        "Beacon.pdf",
+        10,
+        "/healthz"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              10
+            ],
+            [
+              "Beacon.pdf",
+              1
+            ],
+            [
+              "Beacon.pdf",
+              9
+            ]
+          ],
+          "ms": 2.71
+        },
+        "dense": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              10
+            ],
+            [
+              "Beacon.pdf",
+              4
+            ],
+            [
+              "Beacon.pdf",
+              8
+            ]
+          ],
+          "ms": 7.72
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              10
+            ],
+            [
+              "Beacon.pdf",
+              1
+            ],
+            [
+              "Beacon.pdf",
+              4
+            ]
+          ],
+          "ms": 9.08
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              10
+            ],
+            [
+              "Beacon.pdf",
+              7
+            ],
+            [
+              "Beacon.pdf",
+              9
+            ]
+          ],
+          "ms": 133.4,
+          "score": 2.77
+        }
+      }
+    ],
+    "answer_ms": 203.44,
+    "answers": [
+      {
+        "text": "The Beacon health endpoint is /healthz.",
+        "page": [
+          "Beacon.pdf",
+          10
+        ],
+        "generated": false,
+        "searches": [
+          "Which path checks the health of Beacon?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "How many workers does Cedar start per queue?",
+    "expected": [
+      [
+        "Cedar.pdf",
+        1,
+        "three"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              9
+            ],
+            [
+              "Cedar.pdf",
+              7
+            ]
+          ],
+          "ms": 2.63
+        },
+        "dense": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              9
+            ],
+            [
+              "Cedar.pdf",
+              7
+            ]
+          ],
+          "ms": 9.98
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              9
+            ],
+            [
+              "Cedar.pdf",
+              7
+            ]
+          ],
+          "ms": 10.24
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              9
+            ],
+            [
+              "Cedar.pdf",
+              8
+            ]
+          ],
+          "ms": 133.13,
+          "score": 9.91
+        }
+      }
+    ],
+    "answer_ms": 192.83,
+    "answers": [
+      {
+        "text": "Cedar starts with three workers per queue.",
+        "page": [
+          "Cedar.pdf",
+          1
+        ],
+        "generated": false,
+        "searches": [
+          "How many workers does Cedar start per queue?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "What is the time limit for a Cedar job?",
+    "expected": [
+      [
+        "Cedar.pdf",
+        2,
+        "90 seconds"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              3
+            ],
+            [
+              "Cedar.pdf",
+              6
+            ]
+          ],
+          "ms": 2.01
+        },
+        "dense": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              2
+            ],
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              3
+            ]
+          ],
+          "ms": 7.83
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              3
+            ],
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ]
+          ],
+          "ms": 9.07
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              2
+            ],
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              3
+            ]
+          ],
+          "ms": 138.23,
+          "score": 6.52
+        }
+      }
+    ],
+    "answer_ms": 309.48,
+    "answers": [
+      {
+        "text": "A Cedar job times out after 90 seconds.",
+        "page": [
+          "Cedar.pdf",
+          2
+        ],
+        "generated": false,
+        "searches": [
+          "What is the time limit for a Cedar job?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "What time zone does Cedar use for recurring jobs?",
+    "expected": [
+      [
+        "Cedar.pdf",
+        3,
+        "UTC"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              3
+            ],
+            [
+              "Cedar.pdf",
+              7
+            ],
+            [
+              "Cedar.pdf",
+              10
+            ]
+          ],
+          "ms": 2.72
+        },
+        "dense": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              3
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ],
+            [
+              "Cedar.pdf",
+              10
+            ]
+          ],
+          "ms": 13.07
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              3
+            ],
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              7
+            ]
+          ],
+          "ms": 16.48
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              3
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ],
+            [
+              "Cedar.pdf",
+              10
+            ]
+          ],
+          "ms": 141.83,
+          "score": 8.43
+        }
+      }
+    ],
+    "answer_ms": 359.54,
+    "answers": [
+      {
+        "text": "UTC",
+        "page": [
+          "Cedar.pdf",
+          3
+        ],
+        "generated": true,
+        "searches": [
+          "What time zone does Cedar use for recurring jobs?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "Where do Cedar jobs go after repeated failures?",
+    "expected": [
+      [
+        "Cedar.pdf",
+        4,
+        "dead-letter queue"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              4
+            ],
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ]
+          ],
+          "ms": 4.23
+        },
+        "dense": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              4
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ]
+          ],
+          "ms": 18.83
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              4
+            ],
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ]
+          ],
+          "ms": 15.36
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              4
+            ],
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              3
+            ]
+          ],
+          "ms": 215.79,
+          "score": 5.37
+        }
+      }
+    ],
+    "answer_ms": 393.6,
+    "answers": [
+      {
+        "text": "the dead-letter queue",
+        "page": [
+          "Cedar.pdf",
+          4
+        ],
+        "generated": true,
+        "searches": [
+          "Where do Cedar jobs go after repeated failures?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "Which priority does Cedar assign to new jobs?",
+    "expected": [
+      [
+        "Cedar.pdf",
+        5,
+        "normal"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              5
+            ],
+            [
+              "Cedar.pdf",
+              7
+            ],
+            [
+              "Cedar.pdf",
+              4
+            ]
+          ],
+          "ms": 2.51
+        },
+        "dense": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              5
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ],
+            [
+              "Cedar.pdf",
+              1
+            ]
+          ],
+          "ms": 16.97
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              5
+            ],
+            [
+              "Cedar.pdf",
+              7
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ]
+          ],
+          "ms": 13.0
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              5
+            ],
+            [
+              "Cedar.pdf",
+              7
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ]
+          ],
+          "ms": 162.03,
+          "score": 9.36
+        }
+      }
+    ],
+    "answer_ms": 227.67,
+    "answers": [
+      {
+        "text": "Cedar assigns new jobs normal priority by default.",
+        "page": [
+          "Cedar.pdf",
+          5
+        ],
+        "generated": false,
+        "searches": [
+          "Which priority does Cedar assign to new jobs?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "How does Cedar encrypt job data at rest?",
+    "expected": [
+      [
+        "Cedar.pdf",
+        6,
+        "AES-256"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              6
+            ],
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Beacon.pdf",
+              10
+            ]
+          ],
+          "ms": 2.42
+        },
+        "dense": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              6
+            ],
+            [
+              "Cedar.pdf",
+              3
+            ],
+            [
+              "Cedar.pdf",
+              10
+            ]
+          ],
+          "ms": 12.03
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              6
+            ],
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ]
+          ],
+          "ms": 11.4
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              6
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ],
+            [
+              "Cedar.pdf",
+              5
+            ]
+          ],
+          "ms": 186.84,
+          "score": 5.73
+        }
+      }
+    ],
+    "answer_ms": 631.28,
+    "answers": [
+      {
+        "text": "AES-256",
+        "page": [
+          "Cedar.pdf",
+          6
+        ],
+        "generated": true,
+        "searches": [
+          "How does Cedar encrypt job data at rest?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "What button stops Cedar from picking up new jobs?",
+    "expected": [
+      [
+        "Cedar.pdf",
+        7,
+        "Pause"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              7
+            ],
+            [
+              "Cedar.pdf",
+              5
+            ],
+            [
+              "Cedar.pdf",
+              10
+            ]
+          ],
+          "ms": 6.77
+        },
+        "dense": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              7
+            ],
+            [
+              "Cedar.pdf",
+              5
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ]
+          ],
+          "ms": 15.52
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              7
+            ],
+            [
+              "Cedar.pdf",
+              5
+            ],
+            [
+              "Cedar.pdf",
+              10
+            ]
+          ],
+          "ms": 19.49
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              7
+            ],
+            [
+              "Cedar.pdf",
+              5
+            ],
+            [
+              "Cedar.pdf",
+              4
+            ]
+          ],
+          "ms": 176.57,
+          "score": 9.49
+        }
+      }
+    ],
+    "answer_ms": 264.98,
+    "answers": [
+      {
+        "text": "Pause",
+        "page": [
+          "Cedar.pdf",
+          7
+        ],
+        "generated": true,
+        "searches": [
+          "What button stops Cedar from picking up new jobs?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "How often does Cedar publish queue depth metrics?",
+    "expected": [
+      [
+        "Cedar.pdf",
+        8,
+        "15 seconds"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              8
+            ],
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              4
+            ]
+          ],
+          "ms": 2.16
+        },
+        "dense": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              8
+            ],
+            [
+              "Cedar.pdf",
+              9
+            ],
+            [
+              "Cedar.pdf",
+              1
+            ]
+          ],
+          "ms": 10.68
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              8
+            ],
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              9
+            ]
+          ],
+          "ms": 10.77
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              8
+            ],
+            [
+              "Cedar.pdf",
+              9
+            ],
+            [
+              "Cedar.pdf",
+              1
+            ]
+          ],
+          "ms": 125.08,
+          "score": 9.51
+        }
+      }
+    ],
+    "answer_ms": 221.94,
+    "answers": [
+      {
+        "text": "every 15 seconds",
+        "page": [
+          "Cedar.pdf",
+          8
+        ],
+        "generated": true,
+        "searches": [
+          "How often does Cedar publish queue depth metrics?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "What is the upper limit on Cedar workers per queue?",
+    "expected": [
+      [
+        "Cedar.pdf",
+        9,
+        "12"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              9
+            ],
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              6
+            ]
+          ],
+          "ms": 2.37
+        },
+        "dense": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              9
+            ],
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              8
+            ]
+          ],
+          "ms": 9.78
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              9
+            ],
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              8
+            ]
+          ],
+          "ms": 9.85
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              9
+            ],
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              8
+            ]
+          ],
+          "ms": 131.48,
+          "score": 5.71
+        }
+      }
+    ],
+    "answer_ms": 254.84,
+    "answers": [
+      {
+        "text": "a maximum of 12 workers",
+        "page": [
+          "Cedar.pdf",
+          9
+        ],
+        "generated": true,
+        "searches": [
+          "What is the upper limit on Cedar workers per queue?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "When does Cedar remove completed jobs?",
+    "expected": [
+      [
+        "Cedar.pdf",
+        10,
+        "seven days"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              5
+            ],
+            [
+              "Cedar.pdf",
+              4
+            ]
+          ],
+          "ms": 4.34
+        },
+        "dense": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ],
+            [
+              "Cedar.pdf",
+              3
+            ]
+          ],
+          "ms": 8.74
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              5
+            ],
+            [
+              "Cedar.pdf",
+              7
+            ]
+          ],
+          "ms": 8.84
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ],
+            [
+              "Cedar.pdf",
+              7
+            ]
+          ],
+          "ms": 103.88,
+          "score": 7.82
+        }
+      }
+    ],
+    "answer_ms": 178.75,
+    "answers": [
+      {
+        "text": "after seven days",
+        "page": [
+          "Cedar.pdf",
+          10
+        ],
+        "generated": true,
+        "searches": [
+          "When does Cedar remove completed jobs?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "When does Atlas run its full backup? How long does Atlas keep daily snapshots?",
+    "expected": [
+      [
+        "Atlas.pdf",
+        1,
+        "02:00 UTC"
+      ],
+      [
+        "Atlas.pdf",
+        2,
+        "14 days"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              1
+            ],
+            [
+              "Atlas.pdf",
+              9
+            ],
+            [
+              "Cedar.pdf",
+              5
+            ]
+          ],
+          "ms": 3.2
+        },
+        "dense": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              1
+            ],
+            [
+              "Atlas.pdf",
+              2
+            ],
+            [
+              "Atlas.pdf",
+              10
+            ]
+          ],
+          "ms": 8.12
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              1
+            ],
+            [
+              "Atlas.pdf",
+              9
+            ],
+            [
+              "Atlas.pdf",
+              10
+            ]
+          ],
+          "ms": 8.7
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              1
+            ],
+            [
+              "Atlas.pdf",
+              2
+            ],
+            [
+              "Atlas.pdf",
+              9
+            ]
+          ],
+          "ms": 120.36,
+          "score": 9.18
+        }
+      },
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              2
+            ],
+            [
+              "Beacon.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ]
+          ],
+          "ms": 2.01
+        },
+        "dense": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              2
+            ],
+            [
+              "Atlas.pdf",
+              1
+            ],
+            [
+              "Atlas.pdf",
+              10
+            ]
+          ],
+          "ms": 8.2
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              2
+            ],
+            [
+              "Atlas.pdf",
+              10
+            ],
+            [
+              "Atlas.pdf",
+              9
+            ]
+          ],
+          "ms": 8.57
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              2
+            ],
+            [
+              "Atlas.pdf",
+              1
+            ],
+            [
+              "Atlas.pdf",
+              10
+            ]
+          ],
+          "ms": 142.05,
+          "score": 10.13
+        }
+      }
+    ],
+    "answer_ms": 1226.69,
+    "answers": [
+      {
+        "text": "02:00 UTC",
+        "page": [
+          "Atlas.pdf",
+          1
+        ],
+        "generated": true,
+        "searches": [
+          "When does Atlas run its full backup?"
+        ]
+      },
+      {
+        "text": "14 days",
+        "page": [
+          "Atlas.pdf",
+          2
+        ],
+        "generated": true,
+        "searches": [
+          "How long does Atlas keep daily snapshots?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "What is the maximum storage per Atlas workspace? How many times will Beacon try a failed webhook again?",
+    "expected": [
+      [
+        "Atlas.pdf",
+        6,
+        "20 GB"
+      ],
+      [
+        "Beacon.pdf",
+        5,
+        "five"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              6
+            ],
+            [
+              "Atlas.pdf",
+              9
+            ],
+            [
+              "Cedar.pdf",
+              9
+            ]
+          ],
+          "ms": 4.07
+        },
+        "dense": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              6
+            ],
+            [
+              "Atlas.pdf",
+              2
+            ],
+            [
+              "Atlas.pdf",
+              10
+            ]
+          ],
+          "ms": 23.62
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              6
+            ],
+            [
+              "Atlas.pdf",
+              4
+            ],
+            [
+              "Atlas.pdf",
+              9
+            ]
+          ],
+          "ms": 21.98
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              6
+            ],
+            [
+              "Atlas.pdf",
+              4
+            ],
+            [
+              "Atlas.pdf",
+              2
+            ]
+          ],
+          "ms": 225.81,
+          "score": 8.27
+        }
+      },
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              5
+            ],
+            [
+              "Beacon.pdf",
+              6
+            ],
+            [
+              "Beacon.pdf",
+              7
+            ]
+          ],
+          "ms": 6.49
+        },
+        "dense": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              5
+            ],
+            [
+              "Beacon.pdf",
+              8
+            ],
+            [
+              "Beacon.pdf",
+              1
+            ]
+          ],
+          "ms": 23.72
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              5
+            ],
+            [
+              "Beacon.pdf",
+              6
+            ],
+            [
+              "Beacon.pdf",
+              7
+            ]
+          ],
+          "ms": 19.25
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              5
+            ],
+            [
+              "Beacon.pdf",
+              6
+            ],
+            [
+              "Beacon.pdf",
+              7
+            ]
+          ],
+          "ms": 213.66,
+          "score": 8.15
+        }
+      }
+    ],
+    "answer_ms": 595.99,
+    "answers": [
+      {
+        "text": "20 GB",
+        "page": [
+          "Atlas.pdf",
+          6
+        ],
+        "generated": true,
+        "searches": [
+          "What is the maximum storage per Atlas workspace?"
+        ]
+      },
+      {
+        "text": "Beacon retries failed webhook deliveries up to five times.",
+        "page": [
+          "Beacon.pdf",
+          5
+        ],
+        "generated": false,
+        "searches": [
+          "How many times will Beacon try a failed webhook again?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "Which algorithm signs Beacon webhooks? How does Cedar encrypt job data at rest?",
+    "expected": [
+      [
+        "Beacon.pdf",
+        7,
+        "HMAC-SHA256"
+      ],
+      [
+        "Cedar.pdf",
+        6,
+        "AES-256"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              7
+            ],
+            [
+              "Beacon.pdf",
+              9
+            ],
+            [
+              "Beacon.pdf",
+              4
+            ]
+          ],
+          "ms": 3.2
+        },
+        "dense": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              7
+            ],
+            [
+              "Beacon.pdf",
+              5
+            ],
+            [
+              "Beacon.pdf",
+              8
+            ]
+          ],
+          "ms": 8.71
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              7
+            ],
+            [
+              "Beacon.pdf",
+              5
+            ],
+            [
+              "Beacon.pdf",
+              4
+            ]
+          ],
+          "ms": 10.74
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              7
+            ],
+            [
+              "Beacon.pdf",
+              6
+            ],
+            [
+              "Beacon.pdf",
+              5
+            ]
+          ],
+          "ms": 139.7,
+          "score": 6.07
+        }
+      },
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              6
+            ],
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Beacon.pdf",
+              10
+            ]
+          ],
+          "ms": 2.67
+        },
+        "dense": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              6
+            ],
+            [
+              "Cedar.pdf",
+              3
+            ],
+            [
+              "Cedar.pdf",
+              10
+            ]
+          ],
+          "ms": 13.02
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              6
+            ],
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ]
+          ],
+          "ms": 10.56
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              6
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ],
+            [
+              "Cedar.pdf",
+              5
+            ]
+          ],
+          "ms": 132.52,
+          "score": 5.73
+        }
+      }
+    ],
+    "answer_ms": 507.59,
+    "answers": [
+      {
+        "text": "HMAC-SHA256",
+        "page": [
+          "Beacon.pdf",
+          7
+        ],
+        "generated": true,
+        "searches": [
+          "Which algorithm signs Beacon webhooks?"
+        ]
+      },
+      {
+        "text": "AES-256",
+        "page": [
+          "Cedar.pdf",
+          6
+        ],
+        "generated": true,
+        "searches": [
+          "How does Cedar encrypt job data at rest?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "What is the upper limit on Cedar workers per queue? When does Cedar remove completed jobs?",
+    "expected": [
+      [
+        "Cedar.pdf",
+        9,
+        "12"
+      ],
+      [
+        "Cedar.pdf",
+        10,
+        "seven days"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              9
+            ],
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              6
+            ]
+          ],
+          "ms": 2.32
+        },
+        "dense": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              9
+            ],
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              8
+            ]
+          ],
+          "ms": 8.96
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              9
+            ],
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              8
+            ]
+          ],
+          "ms": 14.46
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              9
+            ],
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              8
+            ]
+          ],
+          "ms": 134.25,
+          "score": 5.71
+        }
+      },
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              5
+            ],
+            [
+              "Cedar.pdf",
+              4
+            ]
+          ],
+          "ms": 2.11
+        },
+        "dense": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ],
+            [
+              "Cedar.pdf",
+              3
+            ]
+          ],
+          "ms": 8.38
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              5
+            ],
+            [
+              "Cedar.pdf",
+              7
+            ]
+          ],
+          "ms": 8.64
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ],
+            [
+              "Cedar.pdf",
+              7
+            ]
+          ],
+          "ms": 105.55,
+          "score": 7.82
+        }
+      }
+    ],
+    "answer_ms": 612.8,
+    "answers": [
+      {
+        "text": "a maximum of 12 workers",
+        "page": [
+          "Cedar.pdf",
+          9
+        ],
+        "generated": true,
+        "searches": [
+          "What is the upper limit on Cedar workers per queue?"
+        ]
+      },
+      {
+        "text": "after seven days",
+        "page": [
+          "Cedar.pdf",
+          10
+        ],
+        "generated": true,
+        "searches": [
+          "When does Cedar remove completed jobs?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "Who can hand over control of an Atlas workspace? What protocol does Atlas use for single sign-on?",
+    "expected": [
+      [
+        "Atlas.pdf",
+        4,
+        "owner"
+      ],
+      [
+        "Atlas.pdf",
+        8,
+        "SAML"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              4
+            ],
+            [
+              "Cedar.pdf",
+              4
+            ],
+            [
+              "Atlas.pdf",
+              9
+            ]
+          ],
+          "ms": 4.32
+        },
+        "dense": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              4
+            ],
+            [
+              "Atlas.pdf",
+              10
+            ],
+            [
+              "Atlas.pdf",
+              8
+            ]
+          ],
+          "ms": 16.89
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              4
+            ],
+            [
+              "Atlas.pdf",
+              9
+            ],
+            [
+              "Atlas.pdf",
+              6
+            ]
+          ],
+          "ms": 14.43
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              4
+            ],
+            [
+              "Atlas.pdf",
+              9
+            ],
+            [
+              "Atlas.pdf",
+              6
+            ]
+          ],
+          "ms": 147.99,
+          "score": 4.29
+        }
+      },
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              8
+            ],
+            [
+              "Atlas.pdf",
+              1
+            ],
+            [
+              "Atlas.pdf",
+              10
+            ]
+          ],
+          "ms": 2.65
+        },
+        "dense": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              8
+            ],
+            [
+              "Atlas.pdf",
+              10
+            ],
+            [
+              "Atlas.pdf",
+              7
+            ]
+          ],
+          "ms": 10.43
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              8
+            ],
+            [
+              "Atlas.pdf",
+              10
+            ],
+            [
+              "Atlas.pdf",
+              1
+            ]
+          ],
+          "ms": 9.67
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              8
+            ],
+            [
+              "Atlas.pdf",
+              5
+            ],
+            [
+              "Atlas.pdf",
+              1
+            ]
+          ],
+          "ms": 148.48,
+          "score": 8.66
+        }
+      }
+    ],
+    "answer_ms": 520.66,
+    "answers": [
+      {
+        "text": "Atlas owner",
+        "page": [
+          "Atlas.pdf",
+          4
+        ],
+        "generated": true,
+        "searches": [
+          "Who can hand over control of an Atlas workspace?"
+        ]
+      },
+      {
+        "text": "SAML",
+        "page": [
+          "Atlas.pdf",
+          8
+        ],
+        "generated": true,
+        "searches": [
+          "What protocol does Atlas use for single sign-on?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "Which identifier do I need to recover an Atlas database? When does Saturday maintenance start for Atlas?",
+    "expected": [
+      [
+        "Atlas.pdf",
+        3,
+        "snapshot identifier"
+      ],
+      [
+        "Atlas.pdf",
+        10,
+        "03:30 UTC"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              3
+            ],
+            [
+              "Cedar.pdf",
+              4
+            ],
+            [
+              "Atlas.pdf",
+              9
+            ]
+          ],
+          "ms": 2.19
+        },
+        "dense": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              3
+            ],
+            [
+              "Atlas.pdf",
+              5
+            ],
+            [
+              "Atlas.pdf",
+              7
+            ]
+          ],
+          "ms": 16.36
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              3
+            ],
+            [
+              "Atlas.pdf",
+              5
+            ],
+            [
+              "Atlas.pdf",
+              2
+            ]
+          ],
+          "ms": 18.28
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              3
+            ],
+            [
+              "Atlas.pdf",
+              2
+            ],
+            [
+              "Atlas.pdf",
+              5
+            ]
+          ],
+          "ms": 185.57,
+          "score": 7.74
+        }
+      },
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              7
+            ],
+            [
+              "Atlas.pdf",
+              5
+            ]
+          ],
+          "ms": 2.72
+        },
+        "dense": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              10
+            ],
+            [
+              "Atlas.pdf",
+              1
+            ],
+            [
+              "Atlas.pdf",
+              2
+            ]
+          ],
+          "ms": 11.85
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              10
+            ],
+            [
+              "Atlas.pdf",
+              2
+            ],
+            [
+              "Atlas.pdf",
+              5
+            ]
+          ],
+          "ms": 10.86
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              10
+            ],
+            [
+              "Atlas.pdf",
+              1
+            ],
+            [
+              "Atlas.pdf",
+              2
+            ]
+          ],
+          "ms": 144.88,
+          "score": 8.95
+        }
+      }
+    ],
+    "answer_ms": 503.54,
+    "answers": [
+      {
+        "text": "To recover an Atlas database, select Restore in the console and enter the snapshot identifier.",
+        "page": [
+          "Atlas.pdf",
+          3
+        ],
+        "generated": false,
+        "searches": [
+          "Which identifier do I need to recover an Atlas database?"
+        ]
+      },
+      {
+        "text": "03:30 UTC",
+        "page": [
+          "Atlas.pdf",
+          10
+        ],
+        "generated": true,
+        "searches": [
+          "When does Saturday maintenance start for Atlas?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "How long is a Beacon access token valid? How long does Beacon retain request logs?",
+    "expected": [
+      [
+        "Beacon.pdf",
+        3,
+        "60 minutes"
+      ],
+      [
+        "Beacon.pdf",
+        8,
+        "30 days"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              3
+            ],
+            [
+              "Beacon.pdf",
+              2
+            ],
+            [
+              "Beacon.pdf",
+              10
+            ]
+          ],
+          "ms": 5.78
+        },
+        "dense": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              3
+            ],
+            [
+              "Beacon.pdf",
+              8
+            ],
+            [
+              "Beacon.pdf",
+              2
+            ]
+          ],
+          "ms": 24.71
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              3
+            ],
+            [
+              "Beacon.pdf",
+              2
+            ],
+            [
+              "Beacon.pdf",
+              10
+            ]
+          ],
+          "ms": 30.75
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              3
+            ],
+            [
+              "Beacon.pdf",
+              2
+            ],
+            [
+              "Beacon.pdf",
+              8
+            ]
+          ],
+          "ms": 150.64,
+          "score": 8.74
+        }
+      },
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              8
+            ],
+            [
+              "Beacon.pdf",
+              10
+            ],
+            [
+              "Beacon.pdf",
+              3
+            ]
+          ],
+          "ms": 2.81
+        },
+        "dense": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              8
+            ],
+            [
+              "Beacon.pdf",
+              1
+            ],
+            [
+              "Beacon.pdf",
+              3
+            ]
+          ],
+          "ms": 10.36
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              8
+            ],
+            [
+              "Beacon.pdf",
+              3
+            ],
+            [
+              "Beacon.pdf",
+              10
+            ]
+          ],
+          "ms": 12.28
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              8
+            ],
+            [
+              "Beacon.pdf",
+              1
+            ],
+            [
+              "Beacon.pdf",
+              3
+            ]
+          ],
+          "ms": 234.19,
+          "score": 10.06
+        }
+      }
+    ],
+    "answer_ms": 689.61,
+    "answers": [
+      {
+        "text": "60 minutes",
+        "page": [
+          "Beacon.pdf",
+          3
+        ],
+        "generated": true,
+        "searches": [
+          "How long is a Beacon access token valid?"
+        ]
+      },
+      {
+        "text": "30 days",
+        "page": [
+          "Beacon.pdf",
+          8
+        ],
+        "generated": true,
+        "searches": [
+          "How long does Beacon retain request logs?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "Which port must I open for secure Beacon traffic? Which path checks the health of Beacon?",
+    "expected": [
+      [
+        "Beacon.pdf",
+        4,
+        "8443"
+      ],
+      [
+        "Beacon.pdf",
+        10,
+        "/healthz"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              4
+            ],
+            [
+              "Beacon.pdf",
+              1
+            ],
+            [
+              "Beacon.pdf",
+              6
+            ]
+          ],
+          "ms": 2.15
+        },
+        "dense": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              4
+            ],
+            [
+              "Beacon.pdf",
+              10
+            ],
+            [
+              "Beacon.pdf",
+              2
+            ]
+          ],
+          "ms": 9.61
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              4
+            ],
+            [
+              "Beacon.pdf",
+              1
+            ],
+            [
+              "Beacon.pdf",
+              2
+            ]
+          ],
+          "ms": 9.82
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              4
+            ],
+            [
+              "Beacon.pdf",
+              1
+            ],
+            [
+              "Beacon.pdf",
+              2
+            ]
+          ],
+          "ms": 138.46,
+          "score": 7.99
+        }
+      },
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              10
+            ],
+            [
+              "Beacon.pdf",
+              1
+            ],
+            [
+              "Beacon.pdf",
+              9
+            ]
+          ],
+          "ms": 2.73
+        },
+        "dense": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              10
+            ],
+            [
+              "Beacon.pdf",
+              4
+            ],
+            [
+              "Beacon.pdf",
+              8
+            ]
+          ],
+          "ms": 8.7
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              10
+            ],
+            [
+              "Beacon.pdf",
+              1
+            ],
+            [
+              "Beacon.pdf",
+              4
+            ]
+          ],
+          "ms": 9.6
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              10
+            ],
+            [
+              "Beacon.pdf",
+              7
+            ],
+            [
+              "Beacon.pdf",
+              9
+            ]
+          ],
+          "ms": 123.07,
+          "score": 2.77
+        }
+      }
+    ],
+    "answer_ms": 463.68,
+    "answers": [
+      {
+        "text": "8443",
+        "page": [
+          "Beacon.pdf",
+          4
+        ],
+        "generated": true,
+        "searches": [
+          "Which port must I open for secure Beacon traffic?"
+        ]
+      },
+      {
+        "text": "The Beacon health endpoint is /healthz.",
+        "page": [
+          "Beacon.pdf",
+          10
+        ],
+        "generated": false,
+        "searches": [
+          "Which path checks the health of Beacon?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "What is the time limit for a Cedar job? Where do Cedar jobs go after repeated failures?",
+    "expected": [
+      [
+        "Cedar.pdf",
+        2,
+        "90 seconds"
+      ],
+      [
+        "Cedar.pdf",
+        4,
+        "dead-letter queue"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              3
+            ],
+            [
+              "Cedar.pdf",
+              6
+            ]
+          ],
+          "ms": 2.47
+        },
+        "dense": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              2
+            ],
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              3
+            ]
+          ],
+          "ms": 11.27
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              3
+            ],
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ]
+          ],
+          "ms": 12.28
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              2
+            ],
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              3
+            ]
+          ],
+          "ms": 148.52,
+          "score": 6.52
+        }
+      },
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              4
+            ],
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ]
+          ],
+          "ms": 2.32
+        },
+        "dense": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              4
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ]
+          ],
+          "ms": 10.76
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              4
+            ],
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ]
+          ],
+          "ms": 8.1
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              4
+            ],
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              3
+            ]
+          ],
+          "ms": 118.36,
+          "score": 5.37
+        }
+      }
+    ],
+    "answer_ms": 466.32,
+    "answers": [
+      {
+        "text": "A Cedar job times out after 90 seconds.",
+        "page": [
+          "Cedar.pdf",
+          2
+        ],
+        "generated": false,
+        "searches": [
+          "What is the time limit for a Cedar job?"
+        ]
+      },
+      {
+        "text": "the dead-letter queue",
+        "page": [
+          "Cedar.pdf",
+          4
+        ],
+        "generated": true,
+        "searches": [
+          "Where do Cedar jobs go after repeated failures?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "Which priority does Cedar assign to new jobs? What button stops Cedar from picking up new jobs?",
+    "expected": [
+      [
+        "Cedar.pdf",
+        5,
+        "normal"
+      ],
+      [
+        "Cedar.pdf",
+        7,
+        "Pause"
+      ]
+    ],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              5
+            ],
+            [
+              "Cedar.pdf",
+              7
+            ],
+            [
+              "Cedar.pdf",
+              4
+            ]
+          ],
+          "ms": 2.16
+        },
+        "dense": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              5
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ],
+            [
+              "Cedar.pdf",
+              1
+            ]
+          ],
+          "ms": 9.74
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              5
+            ],
+            [
+              "Cedar.pdf",
+              7
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ]
+          ],
+          "ms": 9.63
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              5
+            ],
+            [
+              "Cedar.pdf",
+              7
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ]
+          ],
+          "ms": 119.76,
+          "score": 9.36
+        }
+      },
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              7
+            ],
+            [
+              "Cedar.pdf",
+              5
+            ],
+            [
+              "Cedar.pdf",
+              10
+            ]
+          ],
+          "ms": 2.42
+        },
+        "dense": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              7
+            ],
+            [
+              "Cedar.pdf",
+              5
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ]
+          ],
+          "ms": 10.08
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              7
+            ],
+            [
+              "Cedar.pdf",
+              5
+            ],
+            [
+              "Cedar.pdf",
+              10
+            ]
+          ],
+          "ms": 10.37
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              7
+            ],
+            [
+              "Cedar.pdf",
+              5
+            ],
+            [
+              "Cedar.pdf",
+              4
+            ]
+          ],
+          "ms": 121.01,
+          "score": 9.49
+        }
+      }
+    ],
+    "answer_ms": 764.14,
+    "answers": [
+      {
+        "text": "Cedar assigns new jobs normal priority by default.",
+        "page": [
+          "Cedar.pdf",
+          5
+        ],
+        "generated": false,
+        "searches": [
+          "Which priority does Cedar assign to new jobs?"
+        ]
+      },
+      {
+        "text": "Pause",
+        "page": [
+          "Cedar.pdf",
+          7
+        ],
+        "generated": true,
+        "searches": [
+          "What button stops Cedar from picking up new jobs?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "What does an Atlas subscription cost?",
+    "expected": [],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              3
+            ],
+            [
+              "Cedar.pdf",
+              4
+            ],
+            [
+              "Beacon.pdf",
+              10
+            ]
+          ],
+          "ms": 2.87
+        },
+        "dense": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              8
+            ],
+            [
+              "Atlas.pdf",
+              2
+            ],
+            [
+              "Atlas.pdf",
+              7
+            ]
+          ],
+          "ms": 11.3
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              3
+            ],
+            [
+              "Atlas.pdf",
+              10
+            ],
+            [
+              "Atlas.pdf",
+              5
+            ]
+          ],
+          "ms": 12.47
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              8
+            ],
+            [
+              "Atlas.pdf",
+              2
+            ],
+            [
+              "Atlas.pdf",
+              5
+            ]
+          ],
+          "ms": 147.31,
+          "score": -4.51
+        }
+      }
+    ],
+    "answer_ms": 225.4,
+    "answers": [
+      {
+        "text": "I couldn\u2019t find enough evidence in these documents.",
+        "page": null,
+        "generated": false,
+        "searches": [
+          "What does an Atlas subscription cost?",
+          "does an atlas"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "Does Atlas support fingerprint authentication?",
+    "expected": [],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              8
+            ],
+            [
+              "Beacon.pdf",
+              10
+            ],
+            [
+              "Beacon.pdf",
+              6
+            ]
+          ],
+          "ms": 2.25
+        },
+        "dense": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              8
+            ],
+            [
+              "Atlas.pdf",
+              3
+            ],
+            [
+              "Atlas.pdf",
+              7
+            ]
+          ],
+          "ms": 9.8
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              8
+            ],
+            [
+              "Atlas.pdf",
+              5
+            ],
+            [
+              "Atlas.pdf",
+              9
+            ]
+          ],
+          "ms": 11.66
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              8
+            ],
+            [
+              "Atlas.pdf",
+              5
+            ],
+            [
+              "Atlas.pdf",
+              9
+            ]
+          ],
+          "ms": 232.91,
+          "score": 5.29
+        }
+      }
+    ],
+    "answer_ms": 236.47,
+    "answers": [
+      {
+        "text": "I couldn\u2019t find enough evidence in these documents.",
+        "page": null,
+        "generated": false,
+        "searches": [
+          "Does Atlas support fingerprint authentication?"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "How do I cancel my Beacon subscription?",
+    "expected": [],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              9
+            ],
+            [
+              "Beacon.pdf",
+              4
+            ],
+            [
+              "Beacon.pdf",
+              10
+            ]
+          ],
+          "ms": 2.89
+        },
+        "dense": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              2
+            ],
+            [
+              "Beacon.pdf",
+              8
+            ],
+            [
+              "Beacon.pdf",
+              3
+            ]
+          ],
+          "ms": 8.74
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              2
+            ],
+            [
+              "Beacon.pdf",
+              4
+            ],
+            [
+              "Beacon.pdf",
+              8
+            ]
+          ],
+          "ms": 9.45
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              2
+            ],
+            [
+              "Beacon.pdf",
+              3
+            ],
+            [
+              "Beacon.pdf",
+              9
+            ]
+          ],
+          "ms": 151.73,
+          "score": -2.44
+        }
+      }
+    ],
+    "answer_ms": 227.75,
+    "answers": [
+      {
+        "text": "I couldn\u2019t find enough evidence in these documents.",
+        "page": null,
+        "generated": false,
+        "searches": [
+          "How do I cancel my Beacon subscription?",
+          "beacon"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "Which countries host Beacon servers?",
+    "expected": [],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              9
+            ],
+            [
+              "Beacon.pdf",
+              4
+            ],
+            [
+              "Beacon.pdf",
+              10
+            ]
+          ],
+          "ms": 2.1
+        },
+        "dense": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              4
+            ],
+            [
+              "Beacon.pdf",
+              8
+            ],
+            [
+              "Beacon.pdf",
+              10
+            ]
+          ],
+          "ms": 7.38
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              4
+            ],
+            [
+              "Beacon.pdf",
+              10
+            ],
+            [
+              "Beacon.pdf",
+              8
+            ]
+          ],
+          "ms": 7.57
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              4
+            ],
+            [
+              "Beacon.pdf",
+              8
+            ],
+            [
+              "Beacon.pdf",
+              5
+            ]
+          ],
+          "ms": 121.99,
+          "score": -5.75
+        }
+      }
+    ],
+    "answer_ms": 189.13,
+    "answers": [
+      {
+        "text": "I couldn\u2019t find enough evidence in these documents.",
+        "page": null,
+        "generated": false,
+        "searches": [
+          "Which countries host Beacon servers?",
+          "beacon"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "What is the phone number for Cedar support?",
+    "expected": [],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              8
+            ],
+            [
+              "Cedar.pdf",
+              6
+            ]
+          ],
+          "ms": 2.09
+        },
+        "dense": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              8
+            ],
+            [
+              "Cedar.pdf",
+              7
+            ]
+          ],
+          "ms": 7.79
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              8
+            ],
+            [
+              "Cedar.pdf",
+              10
+            ]
+          ],
+          "ms": 8.09
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              6
+            ],
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              7
+            ]
+          ],
+          "ms": 124.34,
+          "score": -0.39
+        }
+      }
+    ],
+    "answer_ms": 221.92,
+    "answers": [
+      {
+        "text": "I couldn\u2019t find enough evidence in these documents.",
+        "page": null,
+        "generated": false,
+        "searches": [
+          "What is the phone number for Cedar support?",
+          "is the number for cedar"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "How much RAM does Cedar require?",
+    "expected": [],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              10
+            ],
+            [
+              "Beacon.pdf",
+              6
+            ],
+            [
+              "Cedar.pdf",
+              10
+            ]
+          ],
+          "ms": 2.57
+        },
+        "dense": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              9
+            ],
+            [
+              "Cedar.pdf",
+              8
+            ],
+            [
+              "Cedar.pdf",
+              1
+            ]
+          ],
+          "ms": 7.6
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              8
+            ]
+          ],
+          "ms": 10.88
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              9
+            ],
+            [
+              "Cedar.pdf",
+              1
+            ],
+            [
+              "Cedar.pdf",
+              8
+            ]
+          ],
+          "ms": 115.45,
+          "score": -2.72
+        }
+      }
+    ],
+    "answer_ms": 264.93,
+    "answers": [
+      {
+        "text": "I couldn\u2019t find enough evidence in these documents.",
+        "page": null,
+        "generated": false,
+        "searches": [
+          "How much RAM does Cedar require?",
+          "does cedar"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "Which operating systems can run Atlas?",
+    "expected": [],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              1
+            ],
+            [
+              "Atlas.pdf",
+              4
+            ],
+            [
+              "Cedar.pdf",
+              5
+            ]
+          ],
+          "ms": 2.47
+        },
+        "dense": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              3
+            ],
+            [
+              "Atlas.pdf",
+              10
+            ],
+            [
+              "Atlas.pdf",
+              8
+            ]
+          ],
+          "ms": 9.81
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              4
+            ],
+            [
+              "Atlas.pdf",
+              10
+            ],
+            [
+              "Atlas.pdf",
+              5
+            ]
+          ],
+          "ms": 12.07
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              1
+            ],
+            [
+              "Atlas.pdf",
+              9
+            ],
+            [
+              "Atlas.pdf",
+              3
+            ]
+          ],
+          "ms": 159.08,
+          "score": -0.63
+        }
+      }
+    ],
+    "answer_ms": 271.29,
+    "answers": [
+      {
+        "text": "I couldn\u2019t find enough evidence in these documents.",
+        "page": null,
+        "generated": false,
+        "searches": [
+          "Which operating systems can run Atlas?",
+          "can run atlas"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "Can I pay for Beacon using Bitcoin?",
+    "expected": [],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              4
+            ],
+            [
+              "Beacon.pdf",
+              4
+            ],
+            [
+              "Beacon.pdf",
+              2
+            ]
+          ],
+          "ms": 2.45
+        },
+        "dense": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              4
+            ],
+            [
+              "Beacon.pdf",
+              10
+            ],
+            [
+              "Beacon.pdf",
+              8
+            ]
+          ],
+          "ms": 9.93
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              4
+            ],
+            [
+              "Beacon.pdf",
+              8
+            ],
+            [
+              "Beacon.pdf",
+              2
+            ]
+          ],
+          "ms": 10.26
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Beacon.pdf",
+              1
+            ],
+            [
+              "Beacon.pdf",
+              4
+            ],
+            [
+              "Beacon.pdf",
+              2
+            ]
+          ],
+          "ms": 141.57,
+          "score": -7.57
+        }
+      }
+    ],
+    "answer_ms": 195.45,
+    "answers": [
+      {
+        "text": "I couldn\u2019t find enough evidence in these documents.",
+        "page": null,
+        "generated": false,
+        "searches": [
+          "Can I pay for Beacon using Bitcoin?",
+          "can for beacon"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "What is the warranty period for Cedar?",
+    "expected": [],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              6
+            ],
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Beacon.pdf",
+              4
+            ]
+          ],
+          "ms": 2.16
+        },
+        "dense": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              8
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ]
+          ],
+          "ms": 9.54
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              3
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ]
+          ],
+          "ms": 8.39
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Cedar.pdf",
+              10
+            ],
+            [
+              "Cedar.pdf",
+              2
+            ],
+            [
+              "Cedar.pdf",
+              3
+            ]
+          ],
+          "ms": 127.41,
+          "score": -2.3
+        }
+      }
+    ],
+    "answer_ms": 227.91,
+    "answers": [
+      {
+        "text": "I couldn\u2019t find enough evidence in these documents.",
+        "page": null,
+        "generated": false,
+        "searches": [
+          "What is the warranty period for Cedar?",
+          "is the for cedar"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "Who founded Atlas?",
+    "expected": [],
+    "retrieval": [
+      {
+        "keyword": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              9
+            ],
+            [
+              "Atlas.pdf",
+              5
+            ],
+            [
+              "Atlas.pdf",
+              10
+            ]
+          ],
+          "ms": 3.33
+        },
+        "dense": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              8
+            ],
+            [
+              "Atlas.pdf",
+              3
+            ],
+            [
+              "Atlas.pdf",
+              5
+            ]
+          ],
+          "ms": 7.01
+        },
+        "hybrid": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              5
+            ],
+            [
+              "Atlas.pdf",
+              8
+            ],
+            [
+              "Atlas.pdf",
+              10
+            ]
+          ],
+          "ms": 7.52
+        },
+        "rerank": {
+          "pages": [
+            [
+              "Atlas.pdf",
+              4
+            ],
+            [
+              "Atlas.pdf",
+              8
+            ],
+            [
+              "Atlas.pdf",
+              9
+            ]
+          ],
+          "ms": 113.33,
+          "score": -5.29
+        }
+      }
+    ],
+    "answer_ms": 305.4,
+    "answers": [
+      {
+        "text": "I couldn\u2019t find enough evidence in these documents.",
+        "page": null,
+        "generated": false,
+        "searches": [
+          "Who founded Atlas?",
+          "atlas"
+        ]
+      }
+    ]
+  }
+]
