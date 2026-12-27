@@ -5,7 +5,7 @@ from demo import manuals
 from models import Models
 from retrieval import Index, page_preview
 
-st.set_page_config(page_title="Advanced RAG", page_icon="📚", layout="wide")
+st.set_page_config(page_title="PageTrace", page_icon="📚", layout="wide")
 
 
 @st.cache_resource(show_spinner="Loading local models…")
@@ -74,7 +74,7 @@ with st.sidebar:
                 st.session_state.pop(key, None)
             st.rerun()
 
-st.title("Ask your documents")
+st.title("PageTrace")
 st.caption("Search across PDFs and inspect the evidence behind each answer.")
 if "index" not in st.session_state:
     st.info("Choose PDFs in the sidebar or load the three demo manuals to try a question.")

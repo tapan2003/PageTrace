@@ -1,4 +1,4 @@
-# Advanced RAG
+# PageTrace — Retrieval-Augmented Generation for PDFs
 
 A local question-answering app for technical PDFs. Upload multiple documents, ask a question and inspect the cited passage and original PDF page in Streamlit.
 
@@ -11,8 +11,8 @@ The app uses Qdrant for keyword and semantic search, a MiniLM cross-encoder for 
 Install Python 3.11 and Git. In PowerShell, run:
 
 ```powershell
-git clone https://github.com/tapan2003/Advanced-RAG.git
-cd Advanced-RAG
+git clone https://github.com/tapan2003/PageTrace.git
+cd PageTrace
 python -m venv .venv
 .\.venv\Scripts\python -m pip install -r requirements.txt
 .\.venv\Scripts\python download_models.py
